@@ -1,0 +1,26 @@
+run_id,model,preprocessing,features,params,inner_group_RMSE
+corn_oil__final,GaussianProcess,sg_first_21,select50,"{""length_factor"": 2.0, ""noise_alpha"": 0.001}",0.0561198158061551
+corn_oil__final,KernelRidge,sg_first_21,select50,"{""alpha"": 0.001, ""gamma"": 0.001}",0.0558467237197251
+corn_oil__final,PLSR,sg_first_21,select50,"{""n_components"": 15}",0.0286625160047369
+corn_oil__final,Ridge,sg_first_21,select50,"{""alpha"": 0.001}",0.0345535190684857
+corn_oil__final,SVR,sg_first_21,select50,"{""C"": 100.0, ""epsilon"": 0.01, ""gamma"": ""scale""}",0.0878234535740788
+corn_starch__final,GaussianProcess,wheat_first,all,"{""length_factor"": 2.0, ""noise_alpha"": 0.001}",0.199033339770911
+corn_starch__final,KernelRidge,sg_first_21,select50,"{""alpha"": 0.001, ""gamma"": 0.001}",0.1923767610529036
+corn_starch__final,PLSR,wheat_first,all,"{""n_components"": 15}",0.1361557699777105
+corn_starch__final,Ridge,wheat_first,all,"{""alpha"": 0.001}",0.1311876134684122
+corn_starch__final,SVR,wheat_first,select50,"{""C"": 10.0, ""epsilon"": 0.01, ""gamma"": ""scale""}",0.3073405855388434
+tecator_fat__final,GaussianProcess,sg_second_11,select50,"{""length_factor"": 2.0, ""noise_alpha"": 0.001}",0.5628793589413282
+tecator_fat__final,KernelRidge,sg_second_11,select50,"{""alpha"": 0.001, ""gamma"": 0.001}",0.6327904980092218
+tecator_fat__final,PLSR,snv,all,"{""n_components"": 12}",1.907359904008008
+tecator_fat__final,Ridge,snv,all,"{""alpha"": 0.001}",1.873896015368394
+tecator_fat__final,SVR,sg_second_11,select50,"{""C"": 10.0, ""epsilon"": 0.01, ""gamma"": ""scale""}",0.8739433048532906
+wheat_moisture__final,GaussianProcess,multi_view_11,select50,"{""length_factor"": 2.0, ""noise_alpha"": 0.001}",0.3168604276217472
+wheat_moisture__final,KernelRidge,multi_view_11,select50,"{""alpha"": 0.001, ""gamma"": 0.001}",0.2801295161042498
+wheat_moisture__final,PLSR,msc,all,"{""n_components"": 15}",0.2613900005198732
+wheat_moisture__final,Ridge,sg_snv_21,all,"{""alpha"": 0.001}",0.2825526210863027
+wheat_moisture__final,SVR,msc,select50,"{""C"": 10.0, ""epsilon"": 0.01, ""gamma"": ""scale""}",0.8079676233303444
+wheat_protein__final,GaussianProcess,sg_second_11,all,"{""length_factor"": 2.0, ""noise_alpha"": 0.001}",0.3365575716073963
+wheat_protein__final,KernelRidge,sg_second_11,all,"{""alpha"": 0.001, ""gamma"": 0.001}",0.3413567371846805
+wheat_protein__final,PLSR,msc,all,"{""n_components"": 15}",0.337139386265124
+wheat_protein__final,Ridge,sg_snv_11,all,"{""alpha"": 0.001}",0.3470095731519166
+wheat_protein__final,SVR,multi_view_11,select50,"{""C"": 10.0, ""epsilon"": 0.05, ""gamma"": ""scale""}",0.6608577884225277

@@ -1,0 +1,6 @@
+task,metric,lower_95,upper_95,method
+wheat_protein,RMSEP_after_minus_before,-0.12051128856531418,0.013570035287922156,paired group-percentile bootstrap conditional on this fitted model and holdout; not external-population uncertainty
+wheat_moisture,RMSEP_after_minus_before,-0.17926754408129372,-0.03075652572007553,paired group-percentile bootstrap conditional on this fitted model and holdout; not external-population uncertainty
+corn_starch,RMSEP_after_minus_before,-0.18805046639186235,-0.0047004998364443525,paired group-percentile bootstrap conditional on this fitted model and holdout; not external-population uncertainty
+corn_oil,RMSEP_after_minus_before,-0.06394130202182566,-0.019182759639178,paired group-percentile bootstrap conditional on this fitted model and holdout; not external-population uncertainty
+tecator_fat,RMSEP_after_minus_before,-2.4327501162290837,-1.4955092489736292,paired group-percentile bootstrap conditional on this fitted model and holdout; not external-population uncertainty

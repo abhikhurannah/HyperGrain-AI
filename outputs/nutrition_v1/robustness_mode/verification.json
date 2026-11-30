@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "metric_rows_recomputed": 79,
+  "all_predictions_reconstructed": true,
+  "fit_groups_exclude_test": true,
+  "raw_PCA_and_target_scaling_fit_on_training_only": true
+}

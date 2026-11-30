@@ -1,0 +1,10 @@
+{
+  "corn": "Eigenvector/Cargill corn source: starch and oil references; one m5 spectrum per 80 source sample rows; 1100-2498 nm, 700 channels. Starch is a carbohydrate component, not total carbohydrate. Oil is not relabelled as total fat. Source basis and assay details are not supplied in the archive.",
+  "tecator": "Tecator Infratec Food and Feed Analyzer, Tecator AB: 240 raw records, first 215 for interpolation plus 25 extrapolation records. Use first 100 raw absorbance channels only. Fat percentages are determined by analytical chemistry. Raw permission statement is preserved. Conservative reference-triplet grouping removes 14 overlapping calibration rows; official 43 test rows remain as 42 proxy groups.",
+  "wheat": "Existing sensAIfood source is evaluated separately on the frozen 120/30 split. This holdout has been used in earlier project iterations; new scores are exploratory.",
+  "sources": [
+    "https://eigenvector.com/resources/data-sets/",
+    "https://lib.stat.cmu.edu/datasets/tecator",
+    "https://www.software.eigenvector.com/docarchive/v78/calibration_transfer.html"
+  ]
+}

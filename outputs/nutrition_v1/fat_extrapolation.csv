@@ -1,0 +1,3 @@
+run_id,task,dataset,target,study,pipeline,seed,training_rows,training_groups,test_rows,test_groups,noise_fraction,noise_seed,Rp2,RMSEP,MAE,RPD,RPIQ,Bias
+tecator_fat__final,tecator_fat,tecator,fat,fat_extrapolation_E1,Before: PLSR,2026,158,136,8,7,0.0,0,-44.072577690250206,9.08993209281905,7.593750081226291,0.1608856082745654,0.2365254193371231,5.521120510687735
+tecator_fat__final,tecator_fat,tecator,fat,fat_extrapolation_E1,After: OOF ensemble,2026,158,136,8,7,0.0,0,-37.66721383515367,8.419297986010532,8.227152439988075,0.1737008544367557,0.2553657090617803,-8.227152439988075

@@ -1,0 +1,14 @@
+{
+  "corn": {
+    "url": "https://eigenvector.com/wp-content/uploads/2019/06/corn.mat_.zip",
+    "file": "data/external_verified/corn_verified.mat",
+    "sha256": "e28fd4be274a54ca57b1f2c67ef5a8bf4981f8314bcc73e4c64836fe658c46b5",
+    "bytes": 1445616
+  },
+  "tecator": {
+    "url": "https://lib.stat.cmu.edu/datasets/tecator",
+    "file": "data/external_verified/tecator.txt",
+    "sha256": "e435c0538cd706473d87525da595d75dbff43a58bf2694104bd948081c3790d7",
+    "bytes": 246934
+  }
+}

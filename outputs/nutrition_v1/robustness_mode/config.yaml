@@ -1,0 +1,47 @@
+clean_RMSE_guard_factor: 1.5
+inner_folds: 3
+models:
+  PLSR:
+    n_components:
+    - 2
+    - 4
+    - 8
+  Ridge:
+    alpha:
+    - 0.1
+    - 10.0
+    - 1000.0
+  SVR:
+    C:
+    - 1.0
+    - 10.0
+    - 100.0
+    epsilon:
+    - 0.05
+    gamma:
+    - scale
+noise_seeds:
+- 11
+- 22
+- 33
+- 44
+- 55
+outer_folds: 3
+output: outputs/nutrition_v1/robustness_mode
+preprocessing:
+- raw
+- snv
+- msc
+- sg_first_21
+ranks:
+- 3
+- 5
+- 8
+- 12
+- 20
+seed: 2026
+validation_noise:
+- 0.0
+- 0.001
+- 0.005
+workers: 4

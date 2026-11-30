@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "metric_rows_recomputed": 270,
+  "transfer_rows_recomputed": 8,
+  "all_predictions_reconstructed": true,
+  "source_labels_unchanged": true,
+  "training_groups_exclude_test": true,
+  "all_selected_model_coefficients_and_PLS_diagnostics_finite": true,
+  "checkpoint_count": 82,
+  "tecator_test_preserved_rows": 43,
+  "tecator_test_reference_groups": 42,
+  "tecator_training_overlap_rows_excluded": 14
+}

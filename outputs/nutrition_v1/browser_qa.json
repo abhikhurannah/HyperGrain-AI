@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "observed": [
+    "Nutrition Models tab loads actual corn starch metrics and both figures",
+    "Food and target selector changes to Tecator fat with matching three-mode metrics and correct 158/43 row counts",
+    "Wheat target selector hidden on nutrition panel"
+  ],
+  "server_stopped_after_review": true
+}

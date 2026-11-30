@@ -1,0 +1,212 @@
+{
+  "wheat_protein__robust_final": {
+    "rank": 20,
+    "preprocessing": "sg_first_21",
+    "model": "Ridge",
+    "params": {
+      "alpha": 10.0
+    },
+    "clean_CV_RMSE": 0.5141729943556582,
+    "robust_CV_MSE": 1.1806378788411571
+  },
+  "wheat_protein__robust_outer_0": {
+    "rank": 20,
+    "preprocessing": "msc",
+    "model": "PLSR",
+    "params": {
+      "n_components": 8
+    },
+    "clean_CV_RMSE": 0.5614456338101681,
+    "robust_CV_MSE": 1.8631157066062487
+  },
+  "wheat_protein__robust_outer_1": {
+    "rank": 20,
+    "preprocessing": "raw",
+    "model": "PLSR",
+    "params": {
+      "n_components": 8
+    },
+    "clean_CV_RMSE": 0.5743868163817282,
+    "robust_CV_MSE": 1.3425715863603858
+  },
+  "wheat_protein__robust_outer_2": {
+    "rank": 20,
+    "preprocessing": "snv",
+    "model": "PLSR",
+    "params": {
+      "n_components": 8
+    },
+    "clean_CV_RMSE": 0.44665452032512487,
+    "robust_CV_MSE": 1.62052037616985
+  },
+  "wheat_moisture__robust_final": {
+    "rank": 8,
+    "preprocessing": "snv",
+    "model": "PLSR",
+    "params": {
+      "n_components": 8
+    },
+    "clean_CV_RMSE": 0.4045765052591782,
+    "robust_CV_MSE": 0.18285253831033457
+  },
+  "wheat_moisture__robust_outer_0": {
+    "rank": 20,
+    "preprocessing": "snv",
+    "model": "Ridge",
+    "params": {
+      "alpha": 10.0
+    },
+    "clean_CV_RMSE": 0.42244590394424936,
+    "robust_CV_MSE": 0.210998284023435
+  },
+  "wheat_moisture__robust_outer_1": {
+    "rank": 20,
+    "preprocessing": "snv",
+    "model": "Ridge",
+    "params": {
+      "alpha": 10.0
+    },
+    "clean_CV_RMSE": 0.37173126494552095,
+    "robust_CV_MSE": 0.146108758805319
+  },
+  "wheat_moisture__robust_outer_2": {
+    "rank": 20,
+    "preprocessing": "snv",
+    "model": "Ridge",
+    "params": {
+      "alpha": 10.0
+    },
+    "clean_CV_RMSE": 0.4218366605976823,
+    "robust_CV_MSE": 0.22386587013251602
+  },
+  "corn_starch__robust_final": {
+    "rank": 12,
+    "preprocessing": "msc",
+    "model": "Ridge",
+    "params": {
+      "alpha": 10.0
+    },
+    "clean_CV_RMSE": 0.27128251937637327,
+    "robust_CV_MSE": 0.12220851363967651
+  },
+  "corn_starch__robust_outer_0": {
+    "rank": 12,
+    "preprocessing": "sg_first_21",
+    "model": "PLSR",
+    "params": {
+      "n_components": 4
+    },
+    "clean_CV_RMSE": 0.3222502633042987,
+    "robust_CV_MSE": 0.16235044386190509
+  },
+  "corn_starch__robust_outer_1": {
+    "rank": 12,
+    "preprocessing": "msc",
+    "model": "Ridge",
+    "params": {
+      "alpha": 10.0
+    },
+    "clean_CV_RMSE": 0.28910488227364556,
+    "robust_CV_MSE": 0.11357019229450671
+  },
+  "corn_starch__robust_outer_2": {
+    "rank": 12,
+    "preprocessing": "sg_first_21",
+    "model": "PLSR",
+    "params": {
+      "n_components": 4
+    },
+    "clean_CV_RMSE": 0.25107067780527004,
+    "robust_CV_MSE": 0.11295616122207715
+  },
+  "corn_oil__robust_final": {
+    "rank": 12,
+    "preprocessing": "sg_first_21",
+    "model": "PLSR",
+    "params": {
+      "n_components": 4
+    },
+    "clean_CV_RMSE": 0.0739996688750793,
+    "robust_CV_MSE": 0.007284033968181308
+  },
+  "corn_oil__robust_outer_0": {
+    "rank": 12,
+    "preprocessing": "raw",
+    "model": "Ridge",
+    "params": {
+      "alpha": 0.1
+    },
+    "clean_CV_RMSE": 0.07803759546463258,
+    "robust_CV_MSE": 0.007642710245178004
+  },
+  "corn_oil__robust_outer_1": {
+    "rank": 8,
+    "preprocessing": "sg_first_21",
+    "model": "SVR",
+    "params": {
+      "C": 10.0,
+      "gamma": "scale",
+      "epsilon": 0.05
+    },
+    "clean_CV_RMSE": 0.09980421906678977,
+    "robust_CV_MSE": 0.010019455712150587
+  },
+  "corn_oil__robust_outer_2": {
+    "rank": 12,
+    "preprocessing": "raw",
+    "model": "Ridge",
+    "params": {
+      "alpha": 0.1
+    },
+    "clean_CV_RMSE": 0.07301349076630193,
+    "robust_CV_MSE": 0.00705007157290885
+  },
+  "tecator_fat__robust_final": {
+    "rank": 12,
+    "preprocessing": "snv",
+    "model": "SVR",
+    "params": {
+      "C": 100.0,
+      "gamma": "scale",
+      "epsilon": 0.05
+    },
+    "clean_CV_RMSE": 1.1309051531495558,
+    "robust_CV_MSE": 1.3641706352286407
+  },
+  "tecator_fat__robust_outer_0": {
+    "rank": 8,
+    "preprocessing": "snv",
+    "model": "SVR",
+    "params": {
+      "C": 100.0,
+      "gamma": "scale",
+      "epsilon": 0.05
+    },
+    "clean_CV_RMSE": 1.7259890156232134,
+    "robust_CV_MSE": 3.1001291048418587
+  },
+  "tecator_fat__robust_outer_1": {
+    "rank": 8,
+    "preprocessing": "msc",
+    "model": "SVR",
+    "params": {
+      "C": 100.0,
+      "gamma": "scale",
+      "epsilon": 0.05
+    },
+    "clean_CV_RMSE": 1.7606755017173643,
+    "robust_CV_MSE": 3.0927400766525683
+  },
+  "tecator_fat__robust_outer_2": {
+    "rank": 20,
+    "preprocessing": "msc",
+    "model": "SVR",
+    "params": {
+      "C": 100.0,
+      "gamma": "scale",
+      "epsilon": 0.05
+    },
+    "clean_CV_RMSE": 1.8302890380648948,
+    "robust_CV_MSE": 3.3110872925765324
+  }
+}

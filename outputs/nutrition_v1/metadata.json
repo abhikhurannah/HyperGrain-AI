@@ -1,0 +1,18 @@
+{
+  "tasks": [
+    "wheat_protein",
+    "wheat_moisture",
+    "corn_starch",
+    "corn_oil",
+    "tecator_fat"
+  ],
+  "searches": 80,
+  "seconds": 69.44263315200806,
+  "targets_not_combined": true,
+  "synthetic_training_rows": 0,
+  "target_normalization": "StandardScaler fitted within each training fold",
+  "new_features": "fold-local supervised wavelength selection or PCA; multiview spectral features; dimension-scaled GaussianProcess; convex training-OOF stacking",
+  "test_selection": false,
+  "tecator_groups": "conservative reference-triplet proxy, not verified biological lot IDs",
+  "wheat_holdout_previously_exposed": true
+}

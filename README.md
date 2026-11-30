@@ -42,3 +42,26 @@ WheatDual-4V cubes are absent and never combined with regression data. Spatial m
 The extension in configs/robustness.yaml compares eight preprocessing methods and six model families. It separates clean-accuracy selection from noise-robust selection, with training-only full-pipeline CV, nested validation, measured learning curves, and duplicate-only augmentation controls. See docs/robustness_improvement_report.md for actual clean/noisy results and limitations. Source and earlier outputs are preserved.
 
 Run `.venv/bin/python scripts/run_robustness.py`, `.venv/bin/python scripts/robustness_report.py`, `.venv/bin/python scripts/accuracy_augmentation.py`, then rerun the report generator. Choose a new output path for replication; report scripts currently read outputs/robustness_v2. Predict new spectra with `.venv/bin/python scripts/predict_quality.py --input spectra.csv --output predictions.csv --mode accuracy` or `--mode robust`. The dashboard has an Improved Models & Noise tab and loads generated results. Stronger augmentation can trade clean accuracy for noise tolerance; neither mode guarantees monotonically increasing R² or external generalization.
+
+## Nutrition extension: starch, oil and true fat references
+
+New source-audited models are on branch feat/nutrition-pipelines. The corn source contains 80 samples with measured starch/oil references; Tecator supplies chemically measured meat fat. The verified corn download matches the repository's earlier unused corn.mat. Targets and food matrices are trained separately: no corn/meat rows are added to the wheat calibration. Starch is not total carbohydrate, and oil is not relabelled total fat.
+
+The new accuracy pipeline combines fold-local wavelength selection/PCA, target normalization, Gaussian-process alternatives and convex training-OOF ensembles. A distinct PCA-denoising pipeline is tuned on clean/noisy training groups. Training/test duplicate protection removes 14 overlapping Tecator calibration rows while preserving all 43 official interpolation test rows. Primary Tecator metrics use 42 conservative reference-signature groups; row metrics are also exported.
+
+Reproduction order in a separate checkout/copy without outputs/nutrition_v1 (retain the frozen wheat split):
+
+```bash
+.venv/bin/python scripts/fetch_nutrition_data.py
+.venv/bin/python scripts/run_nutrition.py
+.venv/bin/python scripts/train_corn_transfer.py
+.venv/bin/python scripts/run_nutrition_robust.py
+.venv/bin/python scripts/verify_nutrition.py
+.venv/bin/python scripts/verify_nutrition_robust.py
+.venv/bin/python scripts/nutrition_report.py
+.venv/bin/python -m pytest -q
+```
+
+The PDF report is output/pdf/HyperGrain_Nutrition_Extension_Report.pdf. Complete results, model selection, predictions, nested CV, noise stress, source audit and calibration-transfer evidence are in outputs/nutrition_v1. The dashboard adds a Nutrition Models tab. New inference uses scripts/predict_nutrition.py with --task wheat_protein/wheat_moisture/corn_starch/corn_oil/tecator_fat, --input/--output and --mode ensemble/baseline/robust. Supply ordered band_000 ... channels on the correct source scale. Corn secondary devices require --instrument mp5spec/mp6spec and paired calibration maps; transfer remains limited.
+
+Dataset sources: https://eigenvector.com/resources/data-sets/ and https://lib.stat.cmu.edu/datasets/tecator. Preserve Tecator's full permission note. No blanket source-data redistribution license is claimed for corn; the new delivery excludes an additional raw corn file and supplies the download route. Very high-fat extrapolation fails, and clean-data improvements can come with noise sensitivity. These are small benchmark results, not independent deployment validation.

@@ -1,0 +1,113 @@
+{
+  "wheat_protein": {
+    "metadata": {
+      "rows": 150,
+      "train_rows": 120,
+      "test_rows": 30,
+      "units": "original reported percentage scale; basis caveat retained",
+      "source": "existing sensAIfood Perten CSV"
+    },
+    "total_X_shape": [
+      150,
+      141
+    ],
+    "unique_training_groups": 120,
+    "unique_test_groups": 30
+  },
+  "wheat_moisture": {
+    "metadata": {
+      "rows": 150,
+      "train_rows": 120,
+      "test_rows": 30,
+      "units": "original reported percentage scale; basis caveat retained",
+      "source": "existing sensAIfood Perten CSV"
+    },
+    "total_X_shape": [
+      150,
+      141
+    ],
+    "unique_training_groups": 120,
+    "unique_test_groups": 30
+  },
+  "corn_starch": {
+    "metadata": {
+      "rows": 80,
+      "train_rows": 64,
+      "test_rows": 16,
+      "units": "source composition scale; percent convention, concentration basis/assays not specified in archive",
+      "source": "https://eigenvector.com/resources/data-sets/",
+      "source_file": "data/external_verified/corn_verified.mat",
+      "input_sha256": "e28fd4be274a54ca57b1f2c67ef5a8bf4981f8314bcc73e4c64836fe658c46b5",
+      "target_column": 3,
+      "row_identity": "source row alignment; same 80 samples across instruments",
+      "signal": "used as supplied; no optical conversion",
+      "redistribution": "source downloadable; no explicit general redistribution license located; raw corn excluded from new delivery archive"
+    },
+    "total_X_shape": [
+      80,
+      700
+    ],
+    "unique_training_groups": 64,
+    "unique_test_groups": 16
+  },
+  "corn_oil": {
+    "metadata": {
+      "rows": 80,
+      "train_rows": 64,
+      "test_rows": 16,
+      "units": "source composition scale; percent convention, concentration basis/assays not specified in archive",
+      "source": "https://eigenvector.com/resources/data-sets/",
+      "source_file": "data/external_verified/corn_verified.mat",
+      "input_sha256": "e28fd4be274a54ca57b1f2c67ef5a8bf4981f8314bcc73e4c64836fe658c46b5",
+      "target_column": 1,
+      "row_identity": "source row alignment; same 80 samples across instruments",
+      "signal": "used as supplied; no optical conversion",
+      "redistribution": "source downloadable; no explicit general redistribution license located; raw corn excluded from new delivery archive"
+    },
+    "total_X_shape": [
+      80,
+      700
+    ],
+    "unique_training_groups": 64,
+    "unique_test_groups": 16
+  },
+  "tecator_fat": {
+    "metadata": {
+      "rows": 240,
+      "original_interpolation_rows": 215,
+      "train_rows": 158,
+      "train_groups": 136,
+      "test_rows": 43,
+      "test_groups": 42,
+      "excluded_training_rows": [
+        "tecator_005",
+        "tecator_008",
+        "tecator_013",
+        "tecator_017",
+        "tecator_058",
+        "tecator_059",
+        "tecator_064",
+        "tecator_086",
+        "tecator_089",
+        "tecator_115",
+        "tecator_135",
+        "tecator_139",
+        "tecator_145",
+        "tecator_150"
+      ],
+      "duplicate_rule": "Conservative equal moisture/fat/protein reference-triplet group proxy; may merge distinct samples sharing recorded triplets. Remove calibration groups overlapping official test; group inner and outer CV. Preserve all 43 test rows and evaluate group means.",
+      "discarded_predictors": "22 supplied PCA scores excluded; recompute transforms within fitting folds",
+      "units": "fat percent determined by analytic chemistry",
+      "source": "https://lib.stat.cmu.edu/datasets/tecator",
+      "input_sha256": "e435c0538cd706473d87525da595d75dbff43a58bf2694104bd948081c3790d7",
+      "permission": "Public domain per source; redistribution requires the original permission note, retained in raw tecator.txt. Publication must acknowledge Tecator instrument/company; source also requests a preprint.",
+      "wavelength_note": "Nominal plotting grid 850-1050nm; derivatives calculated per channel, no invented exact channel wavelengths"
+    },
+    "total_X_shape": [
+      240,
+      100
+    ],
+    "unique_training_groups": 136,
+    "unique_test_groups": 42
+  }
+}

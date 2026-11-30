@@ -1,0 +1,89 @@
+curve_seeds:
+- 11
+- 22
+- 33
+curve_sizes:
+  corn:
+  - 16
+  - 32
+  - 48
+  - 64
+  tecator:
+  - 30
+  - 60
+  - 90
+  - 136
+  wheat:
+  - 30
+  - 60
+  - 90
+  - 120
+ensemble_members: 3
+ensemble_weight_penalty: 0.01
+features:
+- all
+- select50
+- pca10
+inner_folds: 3
+models:
+  GaussianProcess:
+    length_factor:
+    - 0.5
+    - 1.0
+    - 2.0
+    noise_alpha:
+    - 0.001
+  KernelRidge:
+    alpha:
+    - 0.001
+    - 0.1
+    gamma:
+    - 0.001
+    - 0.01
+  PLSR:
+    n_components:
+    - 1
+    - 2
+    - 4
+    - 8
+    - 12
+    - 15
+  Ridge:
+    alpha:
+    - 0.001
+    - 0.1
+    - 10.0
+  SVR:
+    C:
+    - 10.0
+    - 100.0
+    epsilon:
+    - 0.01
+    - 0.05
+    gamma:
+    - scale
+noise_fractions:
+- 0.0
+- 0.001
+- 0.005
+noise_seeds:
+- 11
+- 22
+- 33
+- 44
+- 55
+outer_folds: 3
+output: outputs/nutrition_v1
+preprocessing:
+- raw
+- snv
+- msc
+- sg_snv_11
+- sg_snv_21
+- sg_first_11
+- sg_first_21
+- sg_second_11
+- multi_view_11
+- wheat_first
+seed: 2026
+workers: 4
