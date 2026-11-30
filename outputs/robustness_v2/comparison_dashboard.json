@@ -1,0 +1,960 @@
+{
+  "comparison": [
+    {
+      "target": "protein",
+      "model": "AccuracySelected",
+      "preprocessing": "snv",
+      "Rp2": 0.9841305601271693,
+      "RMSEP": 0.33239020334467473,
+      "MAE": 0.242519764710031,
+      "RPD": 8.073852838959422
+    },
+    {
+      "target": "protein",
+      "model": "ExtraTrees",
+      "preprocessing": "sg_d2_25",
+      "Rp2": 0.9475450710277596,
+      "RMSEP": 0.6043110948369639,
+      "MAE": 0.48975266430225656,
+      "RPD": 4.440874261361566
+    },
+    {
+      "target": "protein",
+      "model": "KernelRidge",
+      "preprocessing": "snv",
+      "Rp2": 0.9620199239923226,
+      "RMSEP": 0.514215698223697,
+      "MAE": 0.40268976562262027,
+      "RPD": 5.218956940029545
+    },
+    {
+      "target": "protein",
+      "model": "PCR",
+      "preprocessing": "msc",
+      "Rp2": 0.9525086642974301,
+      "RMSEP": 0.5750089549657548,
+      "MAE": 0.4554669088144057,
+      "RPD": 4.667178769548954
+    },
+    {
+      "target": "protein",
+      "model": "PLSR",
+      "preprocessing": "raw",
+      "Rp2": 0.9638880471986611,
+      "RMSEP": 0.501409898369612,
+      "MAE": 0.37830554605722166,
+      "RPD": 5.352246925405622
+    },
+    {
+      "target": "protein",
+      "model": "Ridge",
+      "preprocessing": "raw",
+      "Rp2": 0.9742685024007007,
+      "RMSEP": 0.4232529051757527,
+      "MAE": 0.33895045549469605,
+      "RPD": 6.340581609953338
+    },
+    {
+      "target": "protein",
+      "model": "SVR",
+      "preprocessing": "sg_d1_25",
+      "Rp2": 0.9371022726483436,
+      "RMSEP": 0.6617361995538725,
+      "MAE": 0.5203648240541365,
+      "RPD": 4.055497626888132
+    },
+    {
+      "target": "moisture",
+      "model": "AccuracySelected",
+      "preprocessing": "snv",
+      "Rp2": 0.9769703147723537,
+      "RMSEP": 0.3265617291662015,
+      "MAE": 0.2490946603549507,
+      "RPD": 6.702203764724576
+    },
+    {
+      "target": "moisture",
+      "model": "ExtraTrees",
+      "preprocessing": "detrend_sg_snv",
+      "Rp2": 0.9435909666181856,
+      "RMSEP": 0.5110879184919023,
+      "MAE": 0.41495570464956555,
+      "RPD": 4.282400681845429
+    },
+    {
+      "target": "moisture",
+      "model": "KernelRidge",
+      "preprocessing": "snv",
+      "Rp2": 0.9473463086247822,
+      "RMSEP": 0.4937825040779079,
+      "MAE": 0.43718217280177424,
+      "RPD": 4.432484408737491
+    },
+    {
+      "target": "moisture",
+      "model": "PCR",
+      "preprocessing": "sg_snv_15",
+      "Rp2": 0.9755750382665772,
+      "RMSEP": 0.3363088004489477,
+      "MAE": 0.26502820558097134,
+      "RPD": 6.507957114743804
+    },
+    {
+      "target": "moisture",
+      "model": "PLSR",
+      "preprocessing": "raw",
+      "Rp2": 0.9483451829117663,
+      "RMSEP": 0.4890763923607402,
+      "MAE": 0.4123935649839021,
+      "RPD": 4.4751357555167415
+    },
+    {
+      "target": "moisture",
+      "model": "Ridge",
+      "preprocessing": "sg_snv_15",
+      "Rp2": 0.9758677596573239,
+      "RMSEP": 0.3342874766295131,
+      "MAE": 0.26222809592692226,
+      "RPD": 6.54730854024297
+    },
+    {
+      "target": "moisture",
+      "model": "SVR",
+      "preprocessing": "msc",
+      "Rp2": 0.9707238846493187,
+      "RMSEP": 0.36819510531363653,
+      "MAE": 0.26862673135360543,
+      "RPD": 5.944357268867862
+    }
+  ],
+  "noise": [
+    {
+      "target": "protein",
+      "pipeline": "Accuracy selection",
+      "noise_fraction": 0.0,
+      "RMSEP_mean": 0.33239020334467473,
+      "RMSEP_std": 0.0
+    },
+    {
+      "target": "protein",
+      "pipeline": "Accuracy selection",
+      "noise_fraction": 0.001,
+      "RMSEP_mean": 1.4546825515440314,
+      "RMSEP_std": 0.1771014129770097
+    },
+    {
+      "target": "protein",
+      "pipeline": "Accuracy selection",
+      "noise_fraction": 0.003,
+      "RMSEP_mean": 4.3066826918615835,
+      "RMSEP_std": 0.5371320509876761
+    },
+    {
+      "target": "protein",
+      "pipeline": "Accuracy selection",
+      "noise_fraction": 0.005,
+      "RMSEP_mean": 7.178438392820259,
+      "RMSEP_std": 0.9010765324890478
+    },
+    {
+      "target": "protein",
+      "pipeline": "Accuracy selection",
+      "noise_fraction": 0.01,
+      "RMSEP_mean": 14.364218608806706,
+      "RMSEP_std": 1.810969181309637
+    },
+    {
+      "target": "protein",
+      "pipeline": "Original PLSR",
+      "noise_fraction": 0.0,
+      "RMSEP_mean": 0.354702586897559,
+      "RMSEP_std": 0.0
+    },
+    {
+      "target": "protein",
+      "pipeline": "Original PLSR",
+      "noise_fraction": 0.001,
+      "RMSEP_mean": 1.1419824394972042,
+      "RMSEP_std": 0.13843038186093282
+    },
+    {
+      "target": "protein",
+      "pipeline": "Original PLSR",
+      "noise_fraction": 0.003,
+      "RMSEP_mean": 3.3042215764624188,
+      "RMSEP_std": 0.4024514257143409
+    },
+    {
+      "target": "protein",
+      "pipeline": "Original PLSR",
+      "noise_fraction": 0.005,
+      "RMSEP_mean": 5.494811594762102,
+      "RMSEP_std": 0.6735939014936653
+    },
+    {
+      "target": "protein",
+      "pipeline": "Original PLSR",
+      "noise_fraction": 0.01,
+      "RMSEP_mean": 10.980653831961302,
+      "RMSEP_std": 1.3527351840864754
+    },
+    {
+      "target": "protein",
+      "pipeline": "Robust selection",
+      "noise_fraction": 0.0,
+      "RMSEP_mean": 0.6617361995538725,
+      "RMSEP_std": 0.0
+    },
+    {
+      "target": "protein",
+      "pipeline": "Robust selection",
+      "noise_fraction": 0.001,
+      "RMSEP_mean": 0.7007662466616174,
+      "RMSEP_std": 0.031073047959788696
+    },
+    {
+      "target": "protein",
+      "pipeline": "Robust selection",
+      "noise_fraction": 0.003,
+      "RMSEP_mean": 0.9759895551436767,
+      "RMSEP_std": 0.08327094356818118
+    },
+    {
+      "target": "protein",
+      "pipeline": "Robust selection",
+      "noise_fraction": 0.005,
+      "RMSEP_mean": 1.3146517087576475,
+      "RMSEP_std": 0.13863110387777347
+    },
+    {
+      "target": "protein",
+      "pipeline": "Robust selection",
+      "noise_fraction": 0.01,
+      "RMSEP_mean": 1.9562242385217914,
+      "RMSEP_std": 0.20760989777672167
+    },
+    {
+      "target": "moisture",
+      "pipeline": "Accuracy selection",
+      "noise_fraction": 0.0,
+      "RMSEP_mean": 0.3265617291662015,
+      "RMSEP_std": 0.0
+    },
+    {
+      "target": "moisture",
+      "pipeline": "Accuracy selection",
+      "noise_fraction": 0.001,
+      "RMSEP_mean": 1.2256467306137822,
+      "RMSEP_std": 0.1773735507212816
+    },
+    {
+      "target": "moisture",
+      "pipeline": "Accuracy selection",
+      "noise_fraction": 0.003,
+      "RMSEP_mean": 3.581329743973882,
+      "RMSEP_std": 0.5264794933642779
+    },
+    {
+      "target": "moisture",
+      "pipeline": "Accuracy selection",
+      "noise_fraction": 0.005,
+      "RMSEP_mean": 5.960572336831207,
+      "RMSEP_std": 0.875203344563456
+    },
+    {
+      "target": "moisture",
+      "pipeline": "Accuracy selection",
+      "noise_fraction": 0.01,
+      "RMSEP_mean": 11.917765979994615,
+      "RMSEP_std": 1.7449860228853573
+    },
+    {
+      "target": "moisture",
+      "pipeline": "Original PLSR",
+      "noise_fraction": 0.0,
+      "RMSEP_mean": 0.4137105779730205,
+      "RMSEP_std": 0.0
+    },
+    {
+      "target": "moisture",
+      "pipeline": "Original PLSR",
+      "noise_fraction": 0.001,
+      "RMSEP_mean": 0.47495321002158325,
+      "RMSEP_std": 0.035708757443155686
+    },
+    {
+      "target": "moisture",
+      "pipeline": "Original PLSR",
+      "noise_fraction": 0.003,
+      "RMSEP_mean": 0.764554019927927,
+      "RMSEP_std": 0.080036968796161
+    },
+    {
+      "target": "moisture",
+      "pipeline": "Original PLSR",
+      "noise_fraction": 0.005,
+      "RMSEP_mean": 1.1311202034394647,
+      "RMSEP_std": 0.11098899291410254
+    },
+    {
+      "target": "moisture",
+      "pipeline": "Original PLSR",
+      "noise_fraction": 0.01,
+      "RMSEP_mean": 2.1170641049544807,
+      "RMSEP_std": 0.18812014276268946
+    },
+    {
+      "target": "moisture",
+      "pipeline": "Robust selection",
+      "noise_fraction": 0.0,
+      "RMSEP_mean": 0.3342874766295131,
+      "RMSEP_std": 0.0
+    },
+    {
+      "target": "moisture",
+      "pipeline": "Robust selection",
+      "noise_fraction": 0.001,
+      "RMSEP_mean": 0.373827594543502,
+      "RMSEP_std": 0.020529151040415392
+    },
+    {
+      "target": "moisture",
+      "pipeline": "Robust selection",
+      "noise_fraction": 0.003,
+      "RMSEP_mean": 0.5512664777427589,
+      "RMSEP_std": 0.06337843086094955
+    },
+    {
+      "target": "moisture",
+      "pipeline": "Robust selection",
+      "noise_fraction": 0.005,
+      "RMSEP_mean": 0.7848170946294983,
+      "RMSEP_std": 0.10030448866493795
+    },
+    {
+      "target": "moisture",
+      "pipeline": "Robust selection",
+      "noise_fraction": 0.01,
+      "RMSEP_mean": 1.430356389630818,
+      "RMSEP_std": 0.1832481844830572
+    }
+  ],
+  "scaling": [
+    {
+      "target": "moisture",
+      "augmentation": "no_augmentation",
+      "nominal_total_N": 150,
+      "noise_fraction": 0.0,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.975867759657324,
+      "Rp2_std": 0.0,
+      "RMSEP_mean": 0.3342874766295131,
+      "RMSEP_std": 0.0
+    },
+    {
+      "target": "moisture",
+      "augmentation": "no_augmentation",
+      "nominal_total_N": 150,
+      "noise_fraction": 0.005,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.8650315013794595,
+      "Rp2_std": 0.032935418898489416,
+      "RMSEP_mean": 0.7848170946294984,
+      "RMSEP_std": 0.10030448866493796
+    },
+    {
+      "target": "protein",
+      "augmentation": "no_augmentation",
+      "nominal_total_N": 150,
+      "noise_fraction": 0.0,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.9371022726483436,
+      "Rp2_std": 0.0,
+      "RMSEP_mean": 0.6617361995538725,
+      "RMSEP_std": 0.0
+    },
+    {
+      "target": "protein",
+      "augmentation": "no_augmentation",
+      "nominal_total_N": 150,
+      "noise_fraction": 0.005,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.7492670825510168,
+      "Rp2_std": 0.053111870991285684,
+      "RMSEP_mean": 1.3146517087576475,
+      "RMSEP_std": 0.13863110387777347
+    },
+    {
+      "target": "moisture",
+      "augmentation": "no_augmentation",
+      "nominal_total_N": 150,
+      "noise_fraction": 0.0,
+      "selection_mode": "accuracy",
+      "Rp2_mean": 0.9769703147723537,
+      "Rp2_std": 0.0,
+      "RMSEP_mean": 0.3265617291662015,
+      "RMSEP_std": 0.0
+    },
+    {
+      "target": "moisture",
+      "augmentation": "no_augmentation",
+      "nominal_total_N": 150,
+      "noise_fraction": 0.005,
+      "selection_mode": "accuracy",
+      "Rp2_mean": -6.821311065584915,
+      "Rp2_std": 2.238614025463556,
+      "RMSEP_mean": 5.960572336831207,
+      "RMSEP_std": 0.8752033445634558
+    },
+    {
+      "target": "protein",
+      "augmentation": "no_augmentation",
+      "nominal_total_N": 150,
+      "noise_fraction": 0.0,
+      "selection_mode": "accuracy",
+      "Rp2_mean": 0.9841305601271693,
+      "Rp2_std": 0.0,
+      "RMSEP_mean": 0.33239020334467473,
+      "RMSEP_std": 0.0
+    },
+    {
+      "target": "protein",
+      "augmentation": "no_augmentation",
+      "nominal_total_N": 150,
+      "noise_fraction": 0.005,
+      "selection_mode": "accuracy",
+      "Rp2_mean": -6.506553422093681,
+      "Rp2_std": 1.966631821114626,
+      "RMSEP_mean": 7.178438392820259,
+      "RMSEP_std": 0.9010765324890477
+    },
+    {
+      "target": "moisture",
+      "augmentation": "duplicate_control",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.0,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.9783081640248739,
+      "Rp2_std": 0.0009874949248974752,
+      "RMSEP_mean": 0.3168593043445428,
+      "RMSEP_std": 0.00727429186253488
+    },
+    {
+      "target": "moisture",
+      "augmentation": "duplicate_control",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.005,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.8329610888126727,
+      "Rp2_std": 0.041609730862424095,
+      "RMSEP_mean": 0.8724472650139035,
+      "RMSEP_std": 0.1116252727584674
+    },
+    {
+      "target": "moisture",
+      "augmentation": "duplicate_control",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.0,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.9794933187252031,
+      "Rp2_std": 0.0007964084202182441,
+      "RMSEP_mean": 0.3081023236694927,
+      "RMSEP_std": 0.0059959525511480835
+    },
+    {
+      "target": "moisture",
+      "augmentation": "duplicate_control",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.005,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.8129024371709949,
+      "Rp2_std": 0.04853332777468541,
+      "RMSEP_mean": 0.9227444611911058,
+      "RMSEP_std": 0.12279249092012869
+    },
+    {
+      "target": "moisture",
+      "augmentation": "mild_noise",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.0,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.9766575197634333,
+      "Rp2_std": 0.0011515510025364723,
+      "RMSEP_mean": 0.3286819648889746,
+      "RMSEP_std": 0.008108649188007534
+    },
+    {
+      "target": "moisture",
+      "augmentation": "mild_noise",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.005,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.8758050506175996,
+      "Rp2_std": 0.03180295395820601,
+      "RMSEP_mean": 0.7519369451645019,
+      "RMSEP_std": 0.09895916653793027
+    },
+    {
+      "target": "moisture",
+      "augmentation": "mild_noise",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.0,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.9772570038996902,
+      "Rp2_std": 0.0013655270266553943,
+      "RMSEP_mean": 0.32439255302718245,
+      "RMSEP_std": 0.009688229317125624
+    },
+    {
+      "target": "moisture",
+      "augmentation": "mild_noise",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.005,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.8905964860459937,
+      "Rp2_std": 0.0299261198374013,
+      "RMSEP_mean": 0.7052232530201339,
+      "RMSEP_std": 0.09676725639864604
+    },
+    {
+      "target": "moisture",
+      "augmentation": "moderate_noise",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.0,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.9613515537945302,
+      "Rp2_std": 0.0024337391303078017,
+      "RMSEP_mean": 0.42285456958079753,
+      "RMSEP_std": 0.01340372706884501
+    },
+    {
+      "target": "moisture",
+      "augmentation": "moderate_noise",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.005,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.9274289203851491,
+      "Rp2_std": 0.01730736977151055,
+      "RMSEP_mean": 0.575347370524887,
+      "RMSEP_std": 0.07125958420603148
+    },
+    {
+      "target": "moisture",
+      "augmentation": "moderate_noise",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.0,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.9587549402449987,
+      "Rp2_std": 0.00280570367593561,
+      "RMSEP_mean": 0.43679274789241757,
+      "RMSEP_std": 0.015048140462289061
+    },
+    {
+      "target": "moisture",
+      "augmentation": "moderate_noise",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.005,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.9332999072178199,
+      "Rp2_std": 0.01418250152596383,
+      "RMSEP_mean": 0.5524618709741281,
+      "RMSEP_std": 0.060728766598998465
+    },
+    {
+      "target": "protein",
+      "augmentation": "duplicate_control",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.0,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.9437211493148311,
+      "Rp2_std": 0.005576072280769246,
+      "RMSEP_mean": 0.6252612700195812,
+      "RMSEP_std": 0.03095581749699986
+    },
+    {
+      "target": "protein",
+      "augmentation": "duplicate_control",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.005,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.6858815787233348,
+      "Rp2_std": 0.06674011099811261,
+      "RMSEP_mean": 1.4706175887497965,
+      "RMSEP_std": 0.156284031931344
+    },
+    {
+      "target": "protein",
+      "augmentation": "duplicate_control",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.0,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.9428032420319188,
+      "Rp2_std": 0.0067366766681890705,
+      "RMSEP_mean": 0.630059319501912,
+      "RMSEP_std": 0.036965878239357215
+    },
+    {
+      "target": "protein",
+      "augmentation": "duplicate_control",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.005,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.6451405921654458,
+      "Rp2_std": 0.07847134660454542,
+      "RMSEP_mean": 1.5624284627351412,
+      "RMSEP_std": 0.17219064595569605
+    },
+    {
+      "target": "protein",
+      "augmentation": "mild_noise",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.0,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.9269471845564636,
+      "Rp2_std": 0.007375797583755372,
+      "RMSEP_mean": 0.7123338314084564,
+      "RMSEP_std": 0.03613502633318705
+    },
+    {
+      "target": "protein",
+      "augmentation": "mild_noise",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.005,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.7626824429203771,
+      "Rp2_std": 0.04299235906870913,
+      "RMSEP_mean": 1.2800681701197891,
+      "RMSEP_std": 0.11735040366706455
+    },
+    {
+      "target": "protein",
+      "augmentation": "mild_noise",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.0,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.9104973507370493,
+      "Rp2_std": 0.009569967282131634,
+      "RMSEP_mean": 0.7883803019155644,
+      "RMSEP_std": 0.041834469279481694
+    },
+    {
+      "target": "protein",
+      "augmentation": "mild_noise",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.005,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.7657758124689203,
+      "Rp2_std": 0.04014269156923648,
+      "RMSEP_mean": 1.2723065728352578,
+      "RMSEP_std": 0.10967275389849342
+    },
+    {
+      "target": "protein",
+      "augmentation": "moderate_noise",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.0,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.9000047718224377,
+      "Rp2_std": 0.011059972574751305,
+      "RMSEP_mean": 0.83322200909919,
+      "RMSEP_std": 0.04605752117431558
+    },
+    {
+      "target": "protein",
+      "augmentation": "moderate_noise",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.005,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.8070542125464022,
+      "Rp2_std": 0.03482170527517439,
+      "RMSEP_mean": 1.1544208966597669,
+      "RMSEP_std": 0.10349196514165303
+    },
+    {
+      "target": "protein",
+      "augmentation": "moderate_noise",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.0,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.8718332498787138,
+      "Rp2_std": 0.011661887361870876,
+      "RMSEP_mean": 0.9437331217154845,
+      "RMSEP_std": 0.04302944974615338
+    },
+    {
+      "target": "protein",
+      "augmentation": "moderate_noise",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.005,
+      "selection_mode": "robust",
+      "Rp2_mean": 0.803668204085088,
+      "Rp2_std": 0.031087224991627718,
+      "RMSEP_mean": 1.165551890122524,
+      "RMSEP_std": 0.09185690511390333
+    },
+    {
+      "target": "moisture",
+      "augmentation": "duplicate_control",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.0,
+      "selection_mode": "accuracy",
+      "Rp2_mean": 0.9734078269786897,
+      "Rp2_std": 0.0008414111883715793,
+      "RMSEP_mean": 0.3508723365885535,
+      "RMSEP_std": 0.005560160045304128
+    },
+    {
+      "target": "moisture",
+      "augmentation": "duplicate_control",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.005,
+      "selection_mode": "accuracy",
+      "Rp2_mean": -11.870027369416547,
+      "Rp2_std": 3.669072868523002,
+      "RMSEP_mean": 7.641472799087649,
+      "RMSEP_std": 1.10305824468141
+    },
+    {
+      "target": "moisture",
+      "augmentation": "duplicate_control",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.0,
+      "selection_mode": "accuracy",
+      "Rp2_mean": 0.9707393086457735,
+      "Rp2_std": 0.0007527887881449469,
+      "RMSEP_mean": 0.36807074377564464,
+      "RMSEP_std": 0.00473050655160892
+    },
+    {
+      "target": "moisture",
+      "augmentation": "duplicate_control",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.005,
+      "selection_mode": "accuracy",
+      "Rp2_mean": -16.618014389893837,
+      "Rp2_std": 4.5752638145463225,
+      "RMSEP_mean": 8.956326807981084,
+      "RMSEP_std": 1.1751569865113627
+    },
+    {
+      "target": "moisture",
+      "augmentation": "mild_noise",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.0,
+      "selection_mode": "accuracy",
+      "Rp2_mean": 0.980644600119598,
+      "Rp2_std": 0.0012069611649335077,
+      "RMSEP_mean": 0.29925026194054394,
+      "RMSEP_std": 0.009279017003579816
+    },
+    {
+      "target": "moisture",
+      "augmentation": "mild_noise",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.005,
+      "selection_mode": "accuracy",
+      "Rp2_mean": -0.4767149996336967,
+      "Rp2_std": 0.47727763442400917,
+      "RMSEP_mean": 2.5833299279033843,
+      "RMSEP_std": 0.40771162657657134
+    },
+    {
+      "target": "moisture",
+      "augmentation": "mild_noise",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.0,
+      "selection_mode": "accuracy",
+      "Rp2_mean": 0.9791292400622815,
+      "Rp2_std": 0.001319818642846128,
+      "RMSEP_mean": 0.31074085407197316,
+      "RMSEP_std": 0.009743545555004786
+    },
+    {
+      "target": "moisture",
+      "augmentation": "mild_noise",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.005,
+      "selection_mode": "accuracy",
+      "Rp2_mean": 0.663720558990663,
+      "Rp2_std": 0.07821971916359653,
+      "RMSEP_mean": 1.2390673130092897,
+      "RMSEP_std": 0.1487550799418958
+    },
+    {
+      "target": "moisture",
+      "augmentation": "moderate_noise",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.0,
+      "selection_mode": "accuracy",
+      "Rp2_mean": 0.9741990809057764,
+      "Rp2_std": 0.0031646506752289055,
+      "RMSEP_mean": 0.34506316017620975,
+      "RMSEP_std": 0.021255345121411945
+    },
+    {
+      "target": "moisture",
+      "augmentation": "moderate_noise",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.005,
+      "selection_mode": "accuracy",
+      "Rp2_mean": 0.5461428161171121,
+      "Rp2_std": 0.13844350464606942,
+      "RMSEP_mean": 1.4326710665370255,
+      "RMSEP_std": 0.22272499825921135
+    },
+    {
+      "target": "moisture",
+      "augmentation": "moderate_noise",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.0,
+      "selection_mode": "accuracy",
+      "Rp2_mean": 0.9602237573339207,
+      "Rp2_std": 0.003527115859934367,
+      "RMSEP_mean": 0.4287831001591839,
+      "RMSEP_std": 0.019298014302642393
+    },
+    {
+      "target": "moisture",
+      "augmentation": "moderate_noise",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.005,
+      "selection_mode": "accuracy",
+      "Rp2_mean": 0.910376173738519,
+      "Rp2_std": 0.0209186172649128,
+      "RMSEP_mean": 0.6396002166747011,
+      "RMSEP_std": 0.07738609595838115
+    },
+    {
+      "target": "protein",
+      "augmentation": "duplicate_control",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.0,
+      "selection_mode": "accuracy",
+      "Rp2_mean": 0.9830667925776269,
+      "Rp2_std": 0.0009368081504205427,
+      "RMSEP_mean": 0.3432328527878671,
+      "RMSEP_std": 0.009452782925487098
+    },
+    {
+      "target": "protein",
+      "augmentation": "duplicate_control",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.005,
+      "selection_mode": "accuracy",
+      "Rp2_mean": -11.716644558390255,
+      "Rp2_std": 3.420067301951557,
+      "RMSEP_mean": 9.332597575891349,
+      "RMSEP_std": 1.2043975336415798
+    },
+    {
+      "target": "protein",
+      "augmentation": "duplicate_control",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.0,
+      "selection_mode": "accuracy",
+      "Rp2_mean": 0.9819554974752516,
+      "Rp2_std": 0.001392660523973967,
+      "RMSEP_mean": 0.35420752913600484,
+      "RMSEP_std": 0.013461390102175433
+    },
+    {
+      "target": "protein",
+      "augmentation": "duplicate_control",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.005,
+      "selection_mode": "accuracy",
+      "Rp2_mean": -17.56680513172067,
+      "Rp2_std": 5.236979991832649,
+      "RMSEP_mean": 11.267007798061934,
+      "RMSEP_std": 1.5297965319963274
+    },
+    {
+      "target": "protein",
+      "augmentation": "mild_noise",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.0,
+      "selection_mode": "accuracy",
+      "Rp2_mean": 0.9697917477615261,
+      "Rp2_std": 0.004563875344627857,
+      "RMSEP_mean": 0.45745422991299567,
+      "RMSEP_std": 0.03408931788354909
+    },
+    {
+      "target": "protein",
+      "augmentation": "mild_noise",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.005,
+      "selection_mode": "accuracy",
+      "Rp2_mean": -2.9466539239033964,
+      "Rp2_std": 1.2575910683834661,
+      "RMSEP_mean": 5.176686754780783,
+      "RMSEP_std": 0.8279037129706932
+    },
+    {
+      "target": "protein",
+      "augmentation": "mild_noise",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.0,
+      "selection_mode": "accuracy",
+      "Rp2_mean": 0.9646714345796612,
+      "Rp2_std": 0.003646781356726941,
+      "RMSEP_mean": 0.49537304705733964,
+      "RMSEP_std": 0.025021707750028713
+    },
+    {
+      "target": "protein",
+      "augmentation": "mild_noise",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.005,
+      "selection_mode": "accuracy",
+      "Rp2_mean": -0.059452349810441535,
+      "Rp2_std": 0.283688613337619,
+      "RMSEP_mean": 2.6919953906075103,
+      "RMSEP_std": 0.3610896641120835
+    },
+    {
+      "target": "protein",
+      "augmentation": "moderate_noise",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.0,
+      "selection_mode": "accuracy",
+      "Rp2_mean": 0.9447273443171731,
+      "Rp2_std": 0.011157606078170334,
+      "RMSEP_mean": 0.6177276229422595,
+      "RMSEP_std": 0.059828767607328526
+    },
+    {
+      "target": "protein",
+      "augmentation": "moderate_noise",
+      "nominal_total_N": 300,
+      "noise_fraction": 0.005,
+      "selection_mode": "accuracy",
+      "Rp2_mean": -0.7966770134090434,
+      "Rp2_std": 0.5397529510325816,
+      "RMSEP_mean": 3.497662067522207,
+      "RMSEP_std": 0.5269014163056058
+    },
+    {
+      "target": "protein",
+      "augmentation": "moderate_noise",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.0,
+      "selection_mode": "accuracy",
+      "Rp2_mean": 0.9208000215958899,
+      "Rp2_std": 0.009966682981618905,
+      "RMSEP_mean": 0.7412630228848661,
+      "RMSEP_std": 0.04619298958434523
+    },
+    {
+      "target": "protein",
+      "augmentation": "moderate_noise",
+      "nominal_total_N": 500,
+      "noise_fraction": 0.005,
+      "selection_mode": "accuracy",
+      "Rp2_mean": 0.6664161713858165,
+      "Rp2_std": 0.07120097882287367,
+      "RMSEP_mean": 1.515493708570152,
+      "RMSEP_std": 0.16110032924826725
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+data: data/sensAIfood_Perten/Wheat_sensAIfood_Perten.csv
+split_manifest: outputs/corrected/split.json
+output: outputs/robustness_v2
+selection_seed: 2026
+seeds: [11, 22, 33, 44, 55, 66, 77, 88, 99, 110]
+subset_sizes: [30, 60, 90, 120]
+cv_folds: 3
+outer_folds: 3
+workers: 4
+preprocessing: [raw, snv, msc, sg_snv_15, sg_snv_25, sg_d1_25, sg_d2_25, detrend_sg_snv]
+model_grids:
+  PLSR: {n_components: [4, 8, 12, 15]}
+  Ridge: {alpha: [0.01, 1, 100]}
+  SVR: {C: [10, 100], gamma: [0.001, scale], epsilon: [0.05]}
+  KernelRidge: {alpha: [0.01, 0.1], gamma: [0.0001, 0.001]}
+  PCR: {n_components: [8, 15], alpha: [1]}
+  ExtraTrees: {min_samples_leaf: [2], max_features: [0.8]}
+validation_noise_fractions: [0.0, 0.001, 0.005]
+selection_objective: mean_MSE_across_clean_and_two_corrupted_measured_validation_scenarios
+noise_test_fractions: [0.0, 0.001, 0.003, 0.005, 0.01]
+synthetic_counts: [0, 150, 350]
+augmentation_methods: [duplicate_control, mild_noise, moderate_noise]
+noise_scale: training_median_within_spectrum_peak_to_peak
+baseline_fraction: 0.002

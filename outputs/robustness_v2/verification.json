@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "audits": [
+    {
+      "file": "predictions.csv",
+      "metric_rows_verified": 8364,
+      "reference_labels_unchanged": true
+    },
+    {
+      "file": "accuracy_augmentation_predictions.csv",
+      "metric_rows_verified": 4920,
+      "reference_labels_unchanged": true
+    }
+  ],
+  "portable_checkpoints_verified": 424,
+  "accuracy_learning_fits_verified": 80,
+  "test_IDs_unchanged": true,
+  "training_parents_exclude_test": true
+}

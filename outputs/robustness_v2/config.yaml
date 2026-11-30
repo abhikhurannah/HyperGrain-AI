@@ -1,0 +1,92 @@
+augmentation_methods:
+- duplicate_control
+- mild_noise
+- moderate_noise
+baseline_fraction: 0.002
+cv_folds: 3
+data: data/sensAIfood_Perten/Wheat_sensAIfood_Perten.csv
+model_grids:
+  ExtraTrees:
+    max_features:
+    - 0.8
+    min_samples_leaf:
+    - 2
+  KernelRidge:
+    alpha:
+    - 0.01
+    - 0.1
+    gamma:
+    - 0.0001
+    - 0.001
+  PCR:
+    alpha:
+    - 1
+    n_components:
+    - 8
+    - 15
+  PLSR:
+    n_components:
+    - 4
+    - 8
+    - 12
+    - 15
+  Ridge:
+    alpha:
+    - 0.01
+    - 1
+    - 100
+  SVR:
+    C:
+    - 10
+    - 100
+    epsilon:
+    - 0.05
+    gamma:
+    - 0.001
+    - scale
+noise_scale: training_median_within_spectrum_peak_to_peak
+noise_test_fractions:
+- 0.0
+- 0.001
+- 0.003
+- 0.005
+- 0.01
+outer_folds: 3
+output: outputs/robustness_v2
+preprocessing:
+- raw
+- snv
+- msc
+- sg_snv_15
+- sg_snv_25
+- sg_d1_25
+- sg_d2_25
+- detrend_sg_snv
+seeds:
+- 11
+- 22
+- 33
+- 44
+- 55
+- 66
+- 77
+- 88
+- 99
+- 110
+selection_objective: mean_MSE_across_clean_and_two_corrupted_measured_validation_scenarios
+selection_seed: 2026
+split_manifest: outputs/corrected/split.json
+subset_sizes:
+- 30
+- 60
+- 90
+- 120
+synthetic_counts:
+- 0
+- 150
+- 350
+validation_noise_fractions:
+- 0.0
+- 0.001
+- 0.005
+workers: 4

@@ -1,0 +1,1045 @@
+{
+  "nested_protein_0": {
+    "run_id": "nested_protein_0",
+    "model": "SVR",
+    "preprocessing": "snv",
+    "params": {
+      "C": 100,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "objective_MSE": 1.071452748125221,
+    "clean_RMSECV": 0.8094084439236633,
+    "stress_RMSECV": 1.369959407486477
+  },
+  "nested_protein_1": {
+    "run_id": "nested_protein_1",
+    "model": "PCR",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "n_components": 15,
+      "alpha": 1
+    },
+    "objective_MSE": 0.9309096116048733,
+    "clean_RMSECV": 0.6845400521447603,
+    "stress_RMSECV": 1.3535776100420749
+  },
+  "nested_protein_2": {
+    "run_id": "nested_protein_2",
+    "model": "PCR",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "n_components": 15,
+      "alpha": 1
+    },
+    "objective_MSE": 0.9917596593861306,
+    "clean_RMSECV": 0.6182396757828391,
+    "stress_RMSECV": 1.4594530178601384
+  },
+  "final_protein": {
+    "run_id": "final_protein",
+    "model": "SVR",
+    "preprocessing": "sg_d1_25",
+    "params": {
+      "C": 10,
+      "gamma": "scale",
+      "epsilon": 0.05
+    },
+    "objective_MSE": 0.9476258979435457,
+    "clean_RMSECV": 0.7756141724867894,
+    "stress_RMSECV": 1.2653077507634019
+  },
+  "learning_protein_11_30": {
+    "run_id": "learning_protein_11_30",
+    "model": "SVR",
+    "preprocessing": "sg_d1_25",
+    "params": {
+      "C": 100,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "objective_MSE": 1.205493631908776,
+    "clean_RMSECV": 0.824831181845683,
+    "stress_RMSECV": 1.4908596625981736
+  },
+  "learning_protein_11_60": {
+    "run_id": "learning_protein_11_60",
+    "model": "Ridge",
+    "preprocessing": "raw",
+    "params": {
+      "alpha": 0.01
+    },
+    "objective_MSE": 0.8273453633927247,
+    "clean_RMSECV": 0.6447097066349606,
+    "stress_RMSECV": 1.2579223590021735
+  },
+  "learning_protein_11_90": {
+    "run_id": "learning_protein_11_90",
+    "model": "SVR",
+    "preprocessing": "detrend_sg_snv",
+    "params": {
+      "C": 100,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "objective_MSE": 0.9378812608363493,
+    "clean_RMSECV": 0.7666907794372285,
+    "stress_RMSECV": 1.2687992260805134
+  },
+  "learning_protein_11_120": {
+    "run_id": "learning_protein_11_120",
+    "model": "SVR",
+    "preprocessing": "snv",
+    "params": {
+      "C": 100,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "objective_MSE": 0.9246892279176118,
+    "clean_RMSECV": 0.6180607699708027,
+    "stress_RMSECV": 1.4114811079667016
+  },
+  "learning_protein_22_30": {
+    "run_id": "learning_protein_22_30",
+    "model": "Ridge",
+    "preprocessing": "detrend_sg_snv",
+    "params": {
+      "alpha": 1
+    },
+    "objective_MSE": 0.8348251179150447,
+    "clean_RMSECV": 0.7695025999235848,
+    "stress_RMSECV": 1.1557426936449733
+  },
+  "learning_protein_22_60": {
+    "run_id": "learning_protein_22_60",
+    "model": "SVR",
+    "preprocessing": "sg_d1_25",
+    "params": {
+      "C": 100,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "objective_MSE": 0.8313445176455861,
+    "clean_RMSECV": 0.5747742949218451,
+    "stress_RMSECV": 1.330416304881861
+  },
+  "learning_protein_22_90": {
+    "run_id": "learning_protein_22_90",
+    "model": "KernelRidge",
+    "preprocessing": "sg_d1_25",
+    "params": {
+      "alpha": 0.01,
+      "gamma": 0.001
+    },
+    "objective_MSE": 0.9089047316881306,
+    "clean_RMSECV": 0.6785687830365993,
+    "stress_RMSECV": 1.3179815460639008
+  },
+  "learning_protein_22_120": {
+    "run_id": "learning_protein_22_120",
+    "model": "KernelRidge",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "alpha": 0.01,
+      "gamma": 0.001
+    },
+    "objective_MSE": 1.1325176451445567,
+    "clean_RMSECV": 0.7984499397099216,
+    "stress_RMSECV": 1.4180181031206653
+  },
+  "learning_protein_33_30": {
+    "run_id": "learning_protein_33_30",
+    "model": "PCR",
+    "preprocessing": "msc",
+    "params": {
+      "n_components": 8,
+      "alpha": 1
+    },
+    "objective_MSE": 1.9191918310414522,
+    "clean_RMSECV": 1.1377311675235442,
+    "stress_RMSECV": 1.7526331441812006
+  },
+  "learning_protein_33_60": {
+    "run_id": "learning_protein_33_60",
+    "model": "Ridge",
+    "preprocessing": "raw",
+    "params": {
+      "alpha": 0.01
+    },
+    "objective_MSE": 1.0682365779744487,
+    "clean_RMSECV": 0.6441476410351002,
+    "stress_RMSECV": 1.5080197554895154
+  },
+  "learning_protein_33_90": {
+    "run_id": "learning_protein_33_90",
+    "model": "KernelRidge",
+    "preprocessing": "sg_d1_25",
+    "params": {
+      "alpha": 0.01,
+      "gamma": 0.0001
+    },
+    "objective_MSE": 1.236797916817643,
+    "clean_RMSECV": 0.9879880112393973,
+    "stress_RMSECV": 1.3240605564735537
+  },
+  "learning_protein_33_120": {
+    "run_id": "learning_protein_33_120",
+    "model": "SVR",
+    "preprocessing": "sg_d1_25",
+    "params": {
+      "C": 10,
+      "gamma": "scale",
+      "epsilon": 0.05
+    },
+    "objective_MSE": 0.9034432531071239,
+    "clean_RMSECV": 0.8048829368868567,
+    "stress_RMSECV": 1.172510358539662
+  },
+  "learning_protein_44_30": {
+    "run_id": "learning_protein_44_30",
+    "model": "SVR",
+    "preprocessing": "sg_d1_25",
+    "params": {
+      "C": 100,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "objective_MSE": 1.5671889463659883,
+    "clean_RMSECV": 1.0155703540861034,
+    "stress_RMSECV": 1.6340937386336478
+  },
+  "learning_protein_44_60": {
+    "run_id": "learning_protein_44_60",
+    "model": "Ridge",
+    "preprocessing": "raw",
+    "params": {
+      "alpha": 0.01
+    },
+    "objective_MSE": 1.002134784512118,
+    "clean_RMSECV": 0.6614031524002644,
+    "stress_RMSECV": 1.4659031397245432
+  },
+  "learning_protein_44_90": {
+    "run_id": "learning_protein_44_90",
+    "model": "SVR",
+    "preprocessing": "sg_d1_25",
+    "params": {
+      "C": 100,
+      "gamma": "scale",
+      "epsilon": 0.05
+    },
+    "objective_MSE": 1.1427811406415067,
+    "clean_RMSECV": 0.8648028073258466,
+    "stress_RMSECV": 1.3634422548755942
+  },
+  "learning_protein_44_120": {
+    "run_id": "learning_protein_44_120",
+    "model": "SVR",
+    "preprocessing": "sg_d2_25",
+    "params": {
+      "C": 10,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "objective_MSE": 0.8277520096140162,
+    "clean_RMSECV": 0.746296494622237,
+    "stress_RMSECV": 1.1829423755890283
+  },
+  "learning_protein_55_30": {
+    "run_id": "learning_protein_55_30",
+    "model": "PCR",
+    "preprocessing": "sg_snv_25",
+    "params": {
+      "n_components": 15,
+      "alpha": 1
+    },
+    "objective_MSE": 1.2116935170452403,
+    "clean_RMSECV": 0.7180873939229329,
+    "stress_RMSECV": 1.595508662556156
+  },
+  "learning_protein_55_60": {
+    "run_id": "learning_protein_55_60",
+    "model": "SVR",
+    "preprocessing": "snv",
+    "params": {
+      "C": 100,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "objective_MSE": 1.1431994633943823,
+    "clean_RMSECV": 0.734694934263982,
+    "stress_RMSECV": 1.5116020152412049
+  },
+  "learning_protein_55_90": {
+    "run_id": "learning_protein_55_90",
+    "model": "SVR",
+    "preprocessing": "snv",
+    "params": {
+      "C": 100,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "objective_MSE": 1.0176505814969319,
+    "clean_RMSECV": 0.7477714595727496,
+    "stress_RMSECV": 1.37056813035608
+  },
+  "learning_protein_55_120": {
+    "run_id": "learning_protein_55_120",
+    "model": "SVR",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "C": 100,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "objective_MSE": 0.8847226318686752,
+    "clean_RMSECV": 0.6635961958772127,
+    "stress_RMSECV": 1.3157650925869542
+  },
+  "learning_protein_66_30": {
+    "run_id": "learning_protein_66_30",
+    "model": "PLSR",
+    "preprocessing": "sg_d2_25",
+    "params": {
+      "n_components": 4
+    },
+    "objective_MSE": 1.0826244150066187,
+    "clean_RMSECV": 0.7515255694348247,
+    "stress_RMSECV": 1.4861467121906096
+  },
+  "learning_protein_66_60": {
+    "run_id": "learning_protein_66_60",
+    "model": "SVR",
+    "preprocessing": "sg_d2_25",
+    "params": {
+      "C": 10,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "objective_MSE": 1.1976046346312157,
+    "clean_RMSECV": 0.8330113263894772,
+    "stress_RMSECV": 1.463601370432948
+  },
+  "learning_protein_66_90": {
+    "run_id": "learning_protein_66_90",
+    "model": "SVR",
+    "preprocessing": "msc",
+    "params": {
+      "C": 100,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "objective_MSE": 0.9697889344423697,
+    "clean_RMSECV": 0.6556236680998621,
+    "stress_RMSECV": 1.4100055484598049
+  },
+  "learning_protein_66_120": {
+    "run_id": "learning_protein_66_120",
+    "model": "SVR",
+    "preprocessing": "snv",
+    "params": {
+      "C": 100,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "objective_MSE": 1.081195062870307,
+    "clean_RMSECV": 0.6635251767391118,
+    "stress_RMSECV": 1.505698647771124
+  },
+  "learning_protein_77_30": {
+    "run_id": "learning_protein_77_30",
+    "model": "PCR",
+    "preprocessing": "snv",
+    "params": {
+      "n_components": 15,
+      "alpha": 1
+    },
+    "objective_MSE": 0.7056505038971302,
+    "clean_RMSECV": 0.5218077698565802,
+    "stress_RMSECV": 1.2331385781833915
+  },
+  "learning_protein_77_60": {
+    "run_id": "learning_protein_77_60",
+    "model": "Ridge",
+    "preprocessing": "sg_snv_25",
+    "params": {
+      "alpha": 1
+    },
+    "objective_MSE": 1.1482900502437,
+    "clean_RMSECV": 0.6402285481735872,
+    "stress_RMSECV": 1.599184700208329
+  },
+  "learning_protein_77_90": {
+    "run_id": "learning_protein_77_90",
+    "model": "Ridge",
+    "preprocessing": "raw",
+    "params": {
+      "alpha": 0.01
+    },
+    "objective_MSE": 0.8412646669395855,
+    "clean_RMSECV": 0.47501261778046305,
+    "stress_RMSECV": 1.4249297363852031
+  },
+  "learning_protein_77_120": {
+    "run_id": "learning_protein_77_120",
+    "model": "SVR",
+    "preprocessing": "snv",
+    "params": {
+      "C": 100,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "objective_MSE": 0.9521667459809052,
+    "clean_RMSECV": 0.605640761586203,
+    "stress_RMSECV": 1.4225952527132406
+  },
+  "learning_protein_88_30": {
+    "run_id": "learning_protein_88_30",
+    "model": "SVR",
+    "preprocessing": "sg_d1_25",
+    "params": {
+      "C": 100,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "objective_MSE": 0.9700712387677849,
+    "clean_RMSECV": 0.8448024893074869,
+    "stress_RMSECV": 1.203678503001727
+  },
+  "learning_protein_88_60": {
+    "run_id": "learning_protein_88_60",
+    "model": "Ridge",
+    "preprocessing": "raw",
+    "params": {
+      "alpha": 0.01
+    },
+    "objective_MSE": 1.2048667696630824,
+    "clean_RMSECV": 0.6665215428074946,
+    "stress_RMSECV": 1.6245082404048838
+  },
+  "learning_protein_88_90": {
+    "run_id": "learning_protein_88_90",
+    "model": "SVR",
+    "preprocessing": "sg_d1_25",
+    "params": {
+      "C": 10,
+      "gamma": "scale",
+      "epsilon": 0.05
+    },
+    "objective_MSE": 1.0626054963865899,
+    "clean_RMSECV": 0.9052929857008428,
+    "stress_RMSECV": 1.2450152407047486
+  },
+  "learning_protein_88_120": {
+    "run_id": "learning_protein_88_120",
+    "model": "SVR",
+    "preprocessing": "sg_d1_25",
+    "params": {
+      "C": 10,
+      "gamma": "scale",
+      "epsilon": 0.05
+    },
+    "objective_MSE": 1.121828014657079,
+    "clean_RMSECV": 0.8368237366877671,
+    "stress_RMSECV": 1.371003716729645
+  },
+  "learning_protein_99_30": {
+    "run_id": "learning_protein_99_30",
+    "model": "SVR",
+    "preprocessing": "sg_d1_25",
+    "params": {
+      "C": 100,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "objective_MSE": 1.4452704734404531,
+    "clean_RMSECV": 0.9748416984748104,
+    "stress_RMSECV": 1.54261179151176
+  },
+  "learning_protein_99_60": {
+    "run_id": "learning_protein_99_60",
+    "model": "SVR",
+    "preprocessing": "msc",
+    "params": {
+      "C": 100,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "objective_MSE": 1.0490372965995294,
+    "clean_RMSECV": 0.8459077091403825,
+    "stress_RMSECV": 1.320953153138856
+  },
+  "learning_protein_99_90": {
+    "run_id": "learning_protein_99_90",
+    "model": "Ridge",
+    "preprocessing": "raw",
+    "params": {
+      "alpha": 0.01
+    },
+    "objective_MSE": 0.971384847981859,
+    "clean_RMSECV": 0.5638522566675293,
+    "stress_RMSECV": 1.482112587407973
+  },
+  "learning_protein_99_120": {
+    "run_id": "learning_protein_99_120",
+    "model": "SVR",
+    "preprocessing": "sg_d1_25",
+    "params": {
+      "C": 10,
+      "gamma": "scale",
+      "epsilon": 0.05
+    },
+    "objective_MSE": 1.0535481052304132,
+    "clean_RMSECV": 0.8596636772408432,
+    "stress_RMSECV": 1.2801658461404117
+  },
+  "learning_protein_110_30": {
+    "run_id": "learning_protein_110_30",
+    "model": "Ridge",
+    "preprocessing": "raw",
+    "params": {
+      "alpha": 0.01
+    },
+    "objective_MSE": 0.6680439510693802,
+    "clean_RMSECV": 0.7215463511463145,
+    "stress_RMSECV": 0.970947920345773
+  },
+  "learning_protein_110_60": {
+    "run_id": "learning_protein_110_60",
+    "model": "PCR",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "n_components": 15,
+      "alpha": 1
+    },
+    "objective_MSE": 1.0803848657571598,
+    "clean_RMSECV": 0.7299299998085614,
+    "stress_RMSECV": 1.4676788719763758
+  },
+  "learning_protein_110_90": {
+    "run_id": "learning_protein_110_90",
+    "model": "SVR",
+    "preprocessing": "sg_d1_25",
+    "params": {
+      "C": 10,
+      "gamma": "scale",
+      "epsilon": 0.05
+    },
+    "objective_MSE": 1.152034373362244,
+    "clean_RMSECV": 0.912512408106347,
+    "stress_RMSECV": 1.3211583525949038
+  },
+  "learning_protein_110_120": {
+    "run_id": "learning_protein_110_120",
+    "model": "SVR",
+    "preprocessing": "sg_d2_25",
+    "params": {
+      "C": 10,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "objective_MSE": 0.9779880502456259,
+    "clean_RMSECV": 0.7743741967265924,
+    "stress_RMSECV": 1.312426265078908
+  },
+  "nested_moisture_0": {
+    "run_id": "nested_moisture_0",
+    "model": "PLSR",
+    "preprocessing": "snv",
+    "params": {
+      "n_components": 4
+    },
+    "objective_MSE": 0.276889871563713,
+    "clean_RMSECV": 0.5070026296250789,
+    "stress_RMSECV": 0.5636694876161179
+  },
+  "nested_moisture_1": {
+    "run_id": "nested_moisture_1",
+    "model": "Ridge",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "alpha": 1
+    },
+    "objective_MSE": 0.18492032353458732,
+    "clean_RMSECV": 0.3556390925125728,
+    "stress_RMSECV": 0.5514855935732869
+  },
+  "nested_moisture_2": {
+    "run_id": "nested_moisture_2",
+    "model": "Ridge",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "alpha": 1
+    },
+    "objective_MSE": 0.18672400157046418,
+    "clean_RMSECV": 0.3511273712186444,
+    "stress_RMSECV": 0.5595866432044949
+  },
+  "final_moisture": {
+    "run_id": "final_moisture",
+    "model": "Ridge",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "alpha": 1
+    },
+    "objective_MSE": 0.2095730618847245,
+    "clean_RMSECV": 0.306809653745755,
+    "stress_RMSECV": 0.65267145334175
+  },
+  "learning_moisture_11_30": {
+    "run_id": "learning_moisture_11_30",
+    "model": "Ridge",
+    "preprocessing": "raw",
+    "params": {
+      "alpha": 0.01
+    },
+    "objective_MSE": 0.19276806608438413,
+    "clean_RMSECV": 0.42320014784480015,
+    "stress_RMSECV": 0.469654252306848
+  },
+  "learning_moisture_11_60": {
+    "run_id": "learning_moisture_11_60",
+    "model": "Ridge",
+    "preprocessing": "raw",
+    "params": {
+      "alpha": 0.01
+    },
+    "objective_MSE": 0.24141627983752156,
+    "clean_RMSECV": 0.4154473895230698,
+    "stress_RMSECV": 0.6110921528248742
+  },
+  "learning_moisture_11_90": {
+    "run_id": "learning_moisture_11_90",
+    "model": "Ridge",
+    "preprocessing": "raw",
+    "params": {
+      "alpha": 0.01
+    },
+    "objective_MSE": 0.2013135896681323,
+    "clean_RMSECV": 0.3678385749020622,
+    "stress_RMSECV": 0.5748660482470868
+  },
+  "learning_moisture_11_120": {
+    "run_id": "learning_moisture_11_120",
+    "model": "PLSR",
+    "preprocessing": "snv",
+    "params": {
+      "n_components": 4
+    },
+    "objective_MSE": 0.2273815964580694,
+    "clean_RMSECV": 0.46386013425847733,
+    "stress_RMSECV": 0.5068179569587467
+  },
+  "learning_moisture_22_30": {
+    "run_id": "learning_moisture_22_30",
+    "model": "SVR",
+    "preprocessing": "snv",
+    "params": {
+      "C": 100,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "objective_MSE": 0.21554877549764773,
+    "clean_RMSECV": 0.4903718065251663,
+    "stress_RMSECV": 0.45503063301958346
+  },
+  "learning_moisture_22_60": {
+    "run_id": "learning_moisture_22_60",
+    "model": "Ridge",
+    "preprocessing": "raw",
+    "params": {
+      "alpha": 0.01
+    },
+    "objective_MSE": 0.23462969736742512,
+    "clean_RMSECV": 0.4047943130544645,
+    "stress_RMSECV": 0.606225986145666
+  },
+  "learning_moisture_22_90": {
+    "run_id": "learning_moisture_22_90",
+    "model": "PCR",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "n_components": 15,
+      "alpha": 1
+    },
+    "objective_MSE": 0.2232137730897751,
+    "clean_RMSECV": 0.33224878840893507,
+    "stress_RMSECV": 0.6596673672440604
+  },
+  "learning_moisture_22_120": {
+    "run_id": "learning_moisture_22_120",
+    "model": "Ridge",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "alpha": 1
+    },
+    "objective_MSE": 0.17611020012205425,
+    "clean_RMSECV": 0.30633185627893966,
+    "stress_RMSECV": 0.585051004466992
+  },
+  "learning_moisture_33_30": {
+    "run_id": "learning_moisture_33_30",
+    "model": "Ridge",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "alpha": 1
+    },
+    "objective_MSE": 0.20124928091617292,
+    "clean_RMSECV": 0.4128097565115127,
+    "stress_RMSECV": 0.5115293279981578
+  },
+  "learning_moisture_33_60": {
+    "run_id": "learning_moisture_33_60",
+    "model": "Ridge",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "alpha": 1
+    },
+    "objective_MSE": 0.2240698987552426,
+    "clean_RMSECV": 0.34903213370207087,
+    "stress_RMSECV": 0.6427100799917478
+  },
+  "learning_moisture_33_90": {
+    "run_id": "learning_moisture_33_90",
+    "model": "Ridge",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "alpha": 1
+    },
+    "objective_MSE": 0.20154821511084609,
+    "clean_RMSECV": 0.3521390971649046,
+    "stress_RMSECV": 0.5937070919679053
+  },
+  "learning_moisture_33_120": {
+    "run_id": "learning_moisture_33_120",
+    "model": "Ridge",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "alpha": 1
+    },
+    "objective_MSE": 0.20543716084001798,
+    "clean_RMSECV": 0.2942607811111336,
+    "stress_RMSECV": 0.6553016167042176
+  },
+  "learning_moisture_44_30": {
+    "run_id": "learning_moisture_44_30",
+    "model": "PCR",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "n_components": 15,
+      "alpha": 1
+    },
+    "objective_MSE": 0.2943432933620233,
+    "clean_RMSECV": 0.42897151441666614,
+    "stress_RMSECV": 0.7163524157503958
+  },
+  "learning_moisture_44_60": {
+    "run_id": "learning_moisture_44_60",
+    "model": "Ridge",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "alpha": 1
+    },
+    "objective_MSE": 0.2447359456927893,
+    "clean_RMSECV": 0.3672814687098456,
+    "stress_RMSECV": 0.6737900117716803
+  },
+  "learning_moisture_44_90": {
+    "run_id": "learning_moisture_44_90",
+    "model": "KernelRidge",
+    "preprocessing": "snv",
+    "params": {
+      "alpha": 0.01,
+      "gamma": 0.0001
+    },
+    "objective_MSE": 0.24777788051134217,
+    "clean_RMSECV": 0.47664095103060056,
+    "stress_RMSECV": 0.5341158431736149
+  },
+  "learning_moisture_44_120": {
+    "run_id": "learning_moisture_44_120",
+    "model": "PCR",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "n_components": 15,
+      "alpha": 1
+    },
+    "objective_MSE": 0.17294365556223426,
+    "clean_RMSECV": 0.3031331763542725,
+    "stress_RMSECV": 0.5766350155963235
+  },
+  "learning_moisture_55_30": {
+    "run_id": "learning_moisture_55_30",
+    "model": "PLSR",
+    "preprocessing": "sg_snv_25",
+    "params": {
+      "n_components": 4
+    },
+    "objective_MSE": 0.1867386424387615,
+    "clean_RMSECV": 0.3846412463997294,
+    "stress_RMSECV": 0.5027120303133185
+  },
+  "learning_moisture_55_60": {
+    "run_id": "learning_moisture_55_60",
+    "model": "Ridge",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "alpha": 1
+    },
+    "objective_MSE": 0.19779255191468814,
+    "clean_RMSECV": 0.3553933022114975,
+    "stress_RMSECV": 0.5917968710637587
+  },
+  "learning_moisture_55_90": {
+    "run_id": "learning_moisture_55_90",
+    "model": "KernelRidge",
+    "preprocessing": "snv",
+    "params": {
+      "alpha": 0.01,
+      "gamma": 0.0001
+    },
+    "objective_MSE": 0.24807482902026942,
+    "clean_RMSECV": 0.47046086853575303,
+    "stress_RMSECV": 0.5475463063009701
+  },
+  "learning_moisture_55_120": {
+    "run_id": "learning_moisture_55_120",
+    "model": "Ridge",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "alpha": 1
+    },
+    "objective_MSE": 0.22293507780850552,
+    "clean_RMSECV": 0.2954827836005402,
+    "stress_RMSECV": 0.6864460906358237
+  },
+  "learning_moisture_66_30": {
+    "run_id": "learning_moisture_66_30",
+    "model": "Ridge",
+    "preprocessing": "msc",
+    "params": {
+      "alpha": 1
+    },
+    "objective_MSE": 0.2930789958967997,
+    "clean_RMSECV": 0.4880219020230871,
+    "stress_RMSECV": 0.6321346693085593
+  },
+  "learning_moisture_66_60": {
+    "run_id": "learning_moisture_66_60",
+    "model": "Ridge",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "alpha": 1
+    },
+    "objective_MSE": 0.22066147597795635,
+    "clean_RMSECV": 0.38987000081651274,
+    "stress_RMSECV": 0.5991278629265419
+  },
+  "learning_moisture_66_90": {
+    "run_id": "learning_moisture_66_90",
+    "model": "Ridge",
+    "preprocessing": "raw",
+    "params": {
+      "alpha": 0.01
+    },
+    "objective_MSE": 0.2081965438170088,
+    "clean_RMSECV": 0.34881190337924056,
+    "stress_RMSECV": 0.6043531935243133
+  },
+  "learning_moisture_66_120": {
+    "run_id": "learning_moisture_66_120",
+    "model": "Ridge",
+    "preprocessing": "msc",
+    "params": {
+      "alpha": 1
+    },
+    "objective_MSE": 0.2325482350809738,
+    "clean_RMSECV": 0.3001863424404258,
+    "stress_RMSECV": 0.7113195998463803
+  },
+  "learning_moisture_77_30": {
+    "run_id": "learning_moisture_77_30",
+    "model": "PLSR",
+    "preprocessing": "raw",
+    "params": {
+      "n_components": 4
+    },
+    "objective_MSE": 0.16864931434065786,
+    "clean_RMSECV": 0.41761053721594993,
+    "stress_RMSECV": 0.40438598007086984
+  },
+  "learning_moisture_77_60": {
+    "run_id": "learning_moisture_77_60",
+    "model": "PCR",
+    "preprocessing": "snv",
+    "params": {
+      "n_components": 8,
+      "alpha": 1
+    },
+    "objective_MSE": 0.23093507062168875,
+    "clean_RMSECV": 0.4138132531997104,
+    "stress_RMSECV": 0.5802412975097242
+  },
+  "learning_moisture_77_90": {
+    "run_id": "learning_moisture_77_90",
+    "model": "SVR",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "C": 100,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "objective_MSE": 0.18707837705607766,
+    "clean_RMSECV": 0.41569738991857913,
+    "stress_RMSECV": 0.4698645249666797
+  },
+  "learning_moisture_77_120": {
+    "run_id": "learning_moisture_77_120",
+    "model": "PCR",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "n_components": 15,
+      "alpha": 1
+    },
+    "objective_MSE": 0.22073643480976524,
+    "clean_RMSECV": 0.30984609141567115,
+    "stress_RMSECV": 0.6720063980396441
+  },
+  "learning_moisture_88_30": {
+    "run_id": "learning_moisture_88_30",
+    "model": "PLSR",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "n_components": 8
+    },
+    "objective_MSE": 0.24389424978277355,
+    "clean_RMSECV": 0.3283515851002946,
+    "stress_RMSECV": 0.7076444430508413
+  },
+  "learning_moisture_88_60": {
+    "run_id": "learning_moisture_88_60",
+    "model": "Ridge",
+    "preprocessing": "snv",
+    "params": {
+      "alpha": 1
+    },
+    "objective_MSE": 0.19145579750088992,
+    "clean_RMSECV": 0.2979106153725776,
+    "stress_RMSECV": 0.6163615262496199
+  },
+  "learning_moisture_88_90": {
+    "run_id": "learning_moisture_88_90",
+    "model": "Ridge",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "alpha": 1
+    },
+    "objective_MSE": 0.20299557484719236,
+    "clean_RMSECV": 0.3268578220292962,
+    "stress_RMSECV": 0.614576376486534
+  },
+  "learning_moisture_88_120": {
+    "run_id": "learning_moisture_88_120",
+    "model": "Ridge",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "alpha": 1
+    },
+    "objective_MSE": 0.21245064303939012,
+    "clean_RMSECV": 0.3132476738904013,
+    "stress_RMSECV": 0.6583987430919406
+  },
+  "learning_moisture_99_30": {
+    "run_id": "learning_moisture_99_30",
+    "model": "Ridge",
+    "preprocessing": "detrend_sg_snv",
+    "params": {
+      "alpha": 1
+    },
+    "objective_MSE": 0.34430223493374995,
+    "clean_RMSECV": 0.4757038151475059,
+    "stress_RMSECV": 0.7477731359881317
+  },
+  "learning_moisture_99_60": {
+    "run_id": "learning_moisture_99_60",
+    "model": "PLSR",
+    "preprocessing": "snv",
+    "params": {
+      "n_components": 4
+    },
+    "objective_MSE": 0.19915504086971922,
+    "clean_RMSECV": 0.42416223291968363,
+    "stress_RMSECV": 0.483875095139612
+  },
+  "learning_moisture_99_90": {
+    "run_id": "learning_moisture_99_90",
+    "model": "PCR",
+    "preprocessing": "snv",
+    "params": {
+      "n_components": 8,
+      "alpha": 1
+    },
+    "objective_MSE": 0.18287488824450807,
+    "clean_RMSECV": 0.3970782056539426,
+    "stress_RMSECV": 0.48133562380739564
+  },
+  "learning_moisture_99_120": {
+    "run_id": "learning_moisture_99_120",
+    "model": "SVR",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "C": 100,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "objective_MSE": 0.18925129453767617,
+    "clean_RMSECV": 0.363008362965066,
+    "stress_RMSECV": 0.5478948392437587
+  },
+  "learning_moisture_110_30": {
+    "run_id": "learning_moisture_110_30",
+    "model": "PLSR",
+    "preprocessing": "raw",
+    "params": {
+      "n_components": 4
+    },
+    "objective_MSE": 0.14581183542588785,
+    "clean_RMSECV": 0.37587884912901787,
+    "stress_RMSECV": 0.39530344470198714
+  },
+  "learning_moisture_110_60": {
+    "run_id": "learning_moisture_110_60",
+    "model": "Ridge",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "alpha": 1
+    },
+    "objective_MSE": 0.17501984468927625,
+    "clean_RMSECV": 0.32747957661829713,
+    "stress_RMSECV": 0.5496402344292574
+  },
+  "learning_moisture_110_90": {
+    "run_id": "learning_moisture_110_90",
+    "model": "Ridge",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "alpha": 1
+    },
+    "objective_MSE": 0.22387565220453728,
+    "clean_RMSECV": 0.30979495356382963,
+    "stress_RMSECV": 0.6770130416874462
+  },
+  "learning_moisture_110_120": {
+    "run_id": "learning_moisture_110_120",
+    "model": "SVR",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "C": 100,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "objective_MSE": 0.23388309990505718,
+    "clean_RMSECV": 0.41950251784286147,
+    "stress_RMSECV": 0.5918920971303753
+  }
+}

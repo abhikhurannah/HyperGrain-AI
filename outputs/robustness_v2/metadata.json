@@ -1,0 +1,13 @@
+{
+  "seconds": 67.41723799705505,
+  "selection_uses_final_test": false,
+  "prior_holdout_already_exposed": true,
+  "selection_objective": "mean_MSE_across_clean_and_two_corrupted_measured_validation_scenarios",
+  "original_samples": 150,
+  "fixed_test_samples": 30,
+  "searches": 88,
+  "evaluation_rows": 8364,
+  "candidate_count": 144,
+  "source_hash": "ab8259ef1d5c512fd3f41aa5ec3955a5bc82c3dc61438ef67681ce46354a30b0",
+  "caveat": "Exploratory iteration on an already reported holdout; external confirmation required. Challenge spectra are simulated copies, not new measured lots."
+}

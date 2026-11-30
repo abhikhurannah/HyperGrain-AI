@@ -1,0 +1,166 @@
+[
+  {
+    "target": "protein",
+    "comparison_label": "AccuracySelected",
+    "model": "Ridge",
+    "preprocessing": "snv",
+    "params": {
+      "alpha": 0.01
+    },
+    "clean_RMSECV": 0.3161772805368198,
+    "stress_RMSECV": 7.119107741080168
+  },
+  {
+    "target": "protein",
+    "comparison_label": "ExtraTrees",
+    "model": "ExtraTrees",
+    "preprocessing": "sg_d2_25",
+    "params": {
+      "min_samples_leaf": 2,
+      "max_features": 0.8
+    },
+    "clean_RMSECV": 0.9298077505559428,
+    "stress_RMSECV": 1.5307150839291717
+  },
+  {
+    "target": "protein",
+    "comparison_label": "KernelRidge",
+    "model": "KernelRidge",
+    "preprocessing": "snv",
+    "params": {
+      "alpha": 0.01,
+      "gamma": 0.001
+    },
+    "clean_RMSECV": 0.6444652103050243,
+    "stress_RMSECV": 1.4547730484849557
+  },
+  {
+    "target": "protein",
+    "comparison_label": "PCR",
+    "model": "PCR",
+    "preprocessing": "msc",
+    "params": {
+      "n_components": 8,
+      "alpha": 1
+    },
+    "clean_RMSECV": 0.7378044337981795,
+    "stress_RMSECV": 1.737326656834359
+  },
+  {
+    "target": "protein",
+    "comparison_label": "PLSR",
+    "model": "PLSR",
+    "preprocessing": "raw",
+    "params": {
+      "n_components": 8
+    },
+    "clean_RMSECV": 0.642998135709858,
+    "stress_RMSECV": 1.660387376123068
+  },
+  {
+    "target": "protein",
+    "comparison_label": "Ridge",
+    "model": "Ridge",
+    "preprocessing": "raw",
+    "params": {
+      "alpha": 0.01
+    },
+    "clean_RMSECV": 0.5304592148170939,
+    "stress_RMSECV": 1.8071409610771687
+  },
+  {
+    "target": "protein",
+    "comparison_label": "SVR",
+    "model": "SVR",
+    "preprocessing": "sg_d1_25",
+    "params": {
+      "C": 10,
+      "gamma": "scale",
+      "epsilon": 0.05
+    },
+    "clean_RMSECV": 0.7756141724867894,
+    "stress_RMSECV": 1.265307750763402
+  },
+  {
+    "target": "moisture",
+    "comparison_label": "AccuracySelected",
+    "model": "Ridge",
+    "preprocessing": "snv",
+    "params": {
+      "alpha": 0.01
+    },
+    "clean_RMSECV": 0.2491756209313831,
+    "stress_RMSECV": 5.060154288288584
+  },
+  {
+    "target": "moisture",
+    "comparison_label": "ExtraTrees",
+    "model": "ExtraTrees",
+    "preprocessing": "detrend_sg_snv",
+    "params": {
+      "min_samples_leaf": 2,
+      "max_features": 0.8
+    },
+    "clean_RMSECV": 0.634253977651437,
+    "stress_RMSECV": 0.7181667048205085
+  },
+  {
+    "target": "moisture",
+    "comparison_label": "KernelRidge",
+    "model": "KernelRidge",
+    "preprocessing": "snv",
+    "params": {
+      "alpha": 0.01,
+      "gamma": 0.0001
+    },
+    "clean_RMSECV": 0.4701587310160703,
+    "stress_RMSECV": 0.5835171433612033
+  },
+  {
+    "target": "moisture",
+    "comparison_label": "PCR",
+    "model": "PCR",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "n_components": 15,
+      "alpha": 1
+    },
+    "clean_RMSECV": 0.3069902975760067,
+    "stress_RMSECV": 0.6620312257815006
+  },
+  {
+    "target": "moisture",
+    "comparison_label": "PLSR",
+    "model": "PLSR",
+    "preprocessing": "raw",
+    "params": {
+      "n_components": 8
+    },
+    "clean_RMSECV": 0.3980466471413105,
+    "stress_RMSECV": 0.6812759788837286
+  },
+  {
+    "target": "moisture",
+    "comparison_label": "Ridge",
+    "model": "Ridge",
+    "preprocessing": "sg_snv_15",
+    "params": {
+      "alpha": 1
+    },
+    "clean_RMSECV": 0.306809653745755,
+    "stress_RMSECV": 0.65267145334175
+  },
+  {
+    "target": "moisture",
+    "comparison_label": "SVR",
+    "model": "SVR",
+    "preprocessing": "msc",
+    "params": {
+      "C": 100,
+      "gamma": 0.001,
+      "epsilon": 0.05
+    },
+    "clean_RMSECV": 0.4054380921826397,
+    "stress_RMSECV": 0.6460480510057359
+  }
+]

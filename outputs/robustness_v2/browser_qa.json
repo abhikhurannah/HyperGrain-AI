@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "checks": [
+    "new Improved Models & Noise tab loaded",
+    "all seven family/selection comparison rows loaded for each target",
+    "protein and moisture selectors",
+    "N=150/300/500 displayed with added-row accounting",
+    "clean and noisy test-copy selectors",
+    "accuracy and robustness mode selectors",
+    "7 N-scaling rows per selected mode/target/noise condition",
+    "responsive layout and generated plots"
+  ]
+}
