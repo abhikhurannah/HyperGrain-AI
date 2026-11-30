@@ -1,0 +1,11 @@
+{
+  "definitions": "R\u00b2 = 1 \u2212 SSE/SST; RMSEP = sqrt(mean squared error); MAE = mean absolute error; RPD = SD(reference, ddof=1)/RMSEP; RPIQ = reference interquartile range/RMSEP; bias = mean(prediction \u2212 reference).",
+  "measured_training_samples": 120,
+  "fixed_test_samples": 30,
+  "training_augmentation": false,
+  "corruption_seeds": 10,
+  "clean_evaluations": 1,
+  "reference_SD_ddof": 1,
+  "test_IDs_unchanged": true,
+  "independent_external_validation": false
+}
