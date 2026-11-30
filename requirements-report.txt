@@ -1,0 +1,2 @@
+# Optional PDF-authoring dependency; experiments use requirements-lock.txt.
+reportlab==4.4.9
