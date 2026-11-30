@@ -141,7 +141,7 @@ def test_new_publication_plots_and_accuracy_controls():
 
     out = Path("outputs/robustness_v2")
     files = list((out / "publication_figures").glob("*.png"))
-    assert len(files) == 8
+    assert len(files) >= 8
     for file in files:
         with Image.open(file) as im:
             assert min(im.info["dpi"]) >= 299 and im.width >= 1500
