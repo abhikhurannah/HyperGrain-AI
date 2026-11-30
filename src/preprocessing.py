@@ -36,7 +36,7 @@ class MSC:
 
     def transform(self, X):
         if self.ref_spectrum is None:
-            self.ref_spectrum = np.mean(X, axis=0)
+            raise RuntimeError("MSC must be fitted on training data before transform")
             
         X_msc = np.zeros_like(X)
         for i in range(X.shape[0]):

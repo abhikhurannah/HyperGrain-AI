@@ -1,0 +1,16 @@
+# Scientific limitations and remaining publication work
+
+- There are 150 recorded sample IDs, regardless of synthetic row count. A nominal 500-row augmented dataset cannot establish generalization to 500 independently measured wheat lots.
+- A fixed random 30-lot holdout is internal validation from the same source, not external validation across instruments, harvests or regions. All seeds reuse it. New independently collected lots and preregistered confirmatory experiments are required.
+- The repository CSV and metadata require provenance, licensing and reference-method verification before public redistribution or laboratory-certification claims. Unique ID strings do not prove biological independence.
+- Augmentation settings reflect training spectral scale, not measured sensor repeatability. A separate wavelength-shift sensitivity supplement uses the metadata accuracy bound (<0.05 nm); it does not establish a real jitter distribution. Thermal drift is unexecuted because temperature replicates are absent. Convex labels remain an exploratory mathematical assumption.
+- SNV and derivative choices were inherited from earlier work; historical exposure of this dataset to model development limits claims that the corrected holdout is prospectively untouched.
+- CNN early stopping reserves measured training-side validation samples; its final fitting counts differ from classical estimators. Its smaller architecture is documented and cannot be directly compared with the original architecture as an isolated leakage correction.
+- The primary study uses hyperparameter CV nested inside a fixed outer holdout. A separate training-only 3-outer-fold/3-inner-fold diagnostic is executed with seed 11 for both targets and all four models; outer-CV repetitions and selection of preprocessing/feature reduction are not claimed. Legacy SPA/CARS, LSTM and CLNet are not scientifically revalidated.
+- No monotonic learning curve or augmentation improvement is guaranteed. Many exploratory comparisons create multiplicity; test scores must not be used to choose augmentation strengths for a confirmatory claim.
+- Dataset B cubes are absent from this checkout. Historical spatial figures cannot be verified. Extrapolating 400–1000 nm cubes into a 950–1650 nm calibration is invalid; the mapper now rejects it. Even overlapping wavelengths would require matched sample preparation, preprocessing, transfer calibration and independent pixel/chemical validation.
+- Bootstrap intervals are conditional on this fixed small holdout and seed-mean predictions. They do not establish population-wide certainty.
+
+The source metadata identifies Kjeldahl/oven methods but contains a basis-label ambiguity, and omits the DA7250 device appearing once in the CSV. The 141/8/1 instrument imbalance precludes an adequate unseen-instrument test. Clarify concentration basis, source measurement traceability, device metadata and reuse permissions before publication.
+
+Augmented CNN fits have more minibatches per epoch under the same maximum epoch count. Therefore apparent augmentation gains may partly reflect a larger optimization budget or parent reweighting. A duplication-only control and matched-update-budget experiment remain necessary to attribute improvements specifically to spectral perturbation. No causal claim of physically improved sensing is made here.

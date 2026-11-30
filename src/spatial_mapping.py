@@ -56,12 +56,14 @@ def map_cube_to_chemical_heatmap(cube, model, hsi_wavelengths, model_wavelengths
         heatmap: 2D np.ndarray (H, W) of predicted chemical percentages (NaN for background)
         mask: 2D binary np.ndarray (H, W)
     """
+    if min(model_wavelengths) < min(hsi_wavelengths) or max(model_wavelengths) > max(hsi_wavelengths):
+        raise ValueError("Model wavelengths exceed measured HSI support; calibration transfer is required")
     H, W, C = cube.shape
     mask = segment_grain_mask(cube)
     
     # Common overlap/interpolation range
     # Interpolator maps cube's spectral profile to model wavelength domain
-    f_interp = interp1d(hsi_wavelengths, cube, axis=-1, bounds_error=False, fill_value="extrapolate")
+    f_interp = interp1d(hsi_wavelengths, cube, axis=-1, bounds_error=True)
     cube_resampled = f_interp(model_wavelengths)  # (H, W, len(model_wavelengths))
 
     grain_pixels_y, grain_pixels_x = np.where(mask == 1)

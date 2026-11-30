@@ -1,0 +1,47 @@
+augmentation:
+  baseline_fraction: 0.002
+  intensity_sd: 0.002
+  methods:
+  - wavelength_shift
+  mild_fraction: 0.001
+  moderate_fraction: 0.005
+  ratios:
+  - 1
+  - 2
+  - 3
+  status: exploratory_scale_relative_sensitivity_not_instrument_calibrated
+  wavelength_shift_bound_nm: 0.05
+cnn:
+  batch_size: 32
+  epochs: 80
+  lr: 0.001
+  patience: 12
+  validation_fraction: 0.2
+  weight_decay: 0.0001
+cv_folds: 3
+data: data/sensAIfood_Perten/Wheat_sensAIfood_Perten.csv
+feature_selection: none
+models:
+- PLSR
+- Ridge
+- SVR
+- CNN
+output: outputs/wavelength_shift_supplement
+preprocessing:
+  moisture: 1st
+  protein: snv
+seeds:
+- 11
+- 22
+- 33
+- 44
+- 55
+- 66
+- 77
+- 88
+- 99
+- 110
+split_seed: 2026
+split_strategy: random_group_holdout
+subset_sizes: []
+workers: 2

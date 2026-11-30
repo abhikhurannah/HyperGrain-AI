@@ -1,0 +1,62 @@
+{
+  "recorded_samples": 150,
+  "unique_ids": 150,
+  "duplicate_spectral_rows": 0,
+  "spectrometers": {
+    "Perten_DA7200": 141,
+    "Perten_DA7300": 8,
+    "Perten_DA7250": 1
+  },
+  "metadata_methods": {
+    "protein": "Kjeldahl",
+    "moisture": "Oven"
+  },
+  "metadata_basis_note": "Moisture reference row says Dry Basis, adjacent comment refers to protein; clarify before conversions",
+  "device_discrepancy": "DA7250 appears in CSV but is omitted from metadata model list",
+  "wavelength_accuracy_metadata_nm": "<0.05",
+  "wavelength_step_nm": 5,
+  "train_target_description": {
+    "Protein": {
+      "count": 120.0,
+      "mean": 12.878836591575,
+      "std": 2.545688143986934,
+      "min": 8.5,
+      "25%": 10.95749998,
+      "50%": 12.650000095,
+      "75%": 14.6974997525,
+      "max": 20.29117012
+    },
+    "Moisture": {
+      "count": 120.0,
+      "mean": 12.472666672908334,
+      "std": 2.5763330812007346,
+      "min": 7.599999905,
+      "25%": 10.474999905,
+      "50%": 12.525000095,
+      "75%": 13.9174997825,
+      "max": 19.28000069
+    }
+  },
+  "test_target_description": {
+    "Protein": {
+      "count": 30.0,
+      "mean": 12.424326928766666,
+      "std": 2.6836695869167015,
+      "min": 8.420000076,
+      "25%": 10.0599999425,
+      "50%": 12.289999965,
+      "75%": 14.55000019,
+      "max": 18.45401001
+    },
+    "Moisture": {
+      "count": 30.0,
+      "mean": 12.219666703333333,
+      "std": 2.188683250632683,
+      "min": 8.0,
+      "25%": 11.025000095,
+      "50%": 12.25,
+      "75%": 13.4249999525,
+      "max": 17.0
+    }
+  }
+}

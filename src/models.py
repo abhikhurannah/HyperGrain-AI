@@ -33,23 +33,14 @@ def compute_metrics(y_true, y_pred):
     r2 = r2_score(y_true, y_pred)
     rmse = np.sqrt(mean_squared_error(y_true, y_pred))
     
-    sd_true = np.std(y_true)
-    rpd_sd = sd_true / (rmse + 1e-8)
-    
-    # Paper formula: RPD = 1 / sqrt(1 - R^2) for R^2 < 1.0
-    if r2 < 1.0 and r2 >= 0:
-        rpd_formula = 1.0 / np.sqrt(1.0 - r2 + 1e-8)
-    elif r2 >= 1.0:
-        rpd_formula = 25.0
-    else:
-        rpd_formula = rpd_sd
-        
-    return {
-        'R2': float(r2),
-        'RMSE': float(rmse),
-        'RPD': float(rpd_formula),
-        'RPD_SD': float(rpd_sd)
-    }
+    try:
+        from .scientific_pipeline import metrics
+    except ImportError:
+        from scientific_pipeline import metrics
+    m = metrics(y_true, y_pred)
+    return {'R2': m['Rp2'], 'RMSE': m['RMSEP'], 'RPD': m['RPD'],
+            'RPD_SD': m['RPD'], 'MAE': m['MAE'], 'Bias': m['Bias'], 'RPIQ': m['RPIQ']}
+
 
 
 class TunedPLSR:
@@ -93,7 +84,7 @@ class TunedPLSR:
 
 class MLRBaseline:
     """
-    Multiple Linear Regression baseline (with slight L2 regularizer for numerical stability).
+    Legacy Ridge regression baseline; historical MLR label was inaccurate.
     """
     def __init__(self, alpha=1e-4):
         self.model = Ridge(alpha=alpha)

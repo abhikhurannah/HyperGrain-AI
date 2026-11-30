@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "url": "http://localhost:8501/",
+  "verified": [
+    "executed results loaded from API",
+    "protein learning curve table",
+    "moisture target selection",
+    "augmentation table including shift supplement:112 target-specific summary rows",
+    "experiment details with source hash, split, seeds and environment",
+    "fitting/validation/synthetic counts",
+    "visual layout at browser viewport"
+  ]
+}

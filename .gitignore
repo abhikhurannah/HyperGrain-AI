@@ -29,3 +29,7 @@ data/Hyperspectral data of wheat seeds/
 # Logs & temp files
 *.log
 scratch/
+
+# Reproducible fitted binaries are included in the delivery archive, not Git history
+outputs/*/checkpoints/
+deliverables/

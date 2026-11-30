@@ -1,0 +1,9 @@
+{
+  "evaluation_rows": 2320,
+  "expected_evaluation_rows": 2320,
+  "all_test_counts_30": true,
+  "learning_curve_no_synthetics": true,
+  "checkpoint_count": 2320,
+  "history_count": 580,
+  "historical_unchanged": true
+}

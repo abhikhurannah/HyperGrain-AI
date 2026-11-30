@@ -1,0 +1,57 @@
+augmentation:
+  baseline_fraction: 0.002
+  intensity_sd: 0.002
+  methods:
+  - mild_noise
+  - moderate_noise
+  - offset
+  - tilt
+  - noise_baseline
+  - mixup
+  - combined
+  - intensity
+  mild_fraction: 0.001
+  moderate_fraction: 0.005
+  ratios:
+  - 1
+  - 2
+  - 3
+  status: exploratory_scale_relative_sensitivity_not_instrument_calibrated
+cnn:
+  batch_size: 32
+  epochs: 80
+  lr: 0.001
+  patience: 12
+  validation_fraction: 0.2
+  weight_decay: 0.0001
+cv_folds: 3
+data: data/sensAIfood_Perten/Wheat_sensAIfood_Perten.csv
+feature_selection: none
+models:
+- PLSR
+- Ridge
+- SVR
+- CNN
+output: outputs/corrected
+preprocessing:
+  moisture: 1st
+  protein: snv
+seeds:
+- 11
+- 22
+- 33
+- 44
+- 55
+- 66
+- 77
+- 88
+- 99
+- 110
+split_seed: 2026
+split_strategy: random_group_holdout
+subset_sizes:
+- 30
+- 60
+- 90
+- 120
+workers: 4

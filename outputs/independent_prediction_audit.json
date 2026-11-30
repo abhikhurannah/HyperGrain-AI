@@ -1,0 +1,23 @@
+{
+  "checks": [
+    {
+      "output": "outputs/corrected",
+      "evaluations_verified": 2320,
+      "all_source_labels_unchanged": true,
+      "all_metrics_recomputed": true,
+      "all_saved_checkpoint_predictions_matched": true,
+      "all_cnn_histories_best_loss_matched": true,
+      "training_only_parents": true
+    },
+    {
+      "output": "outputs/wavelength_shift_supplement",
+      "evaluations_verified": 320,
+      "all_source_labels_unchanged": true,
+      "all_metrics_recomputed": true,
+      "all_saved_checkpoint_predictions_matched": true,
+      "all_cnn_histories_best_loss_matched": true,
+      "training_only_parents": true
+    }
+  ],
+  "seconds": 10.169897079467773
+}

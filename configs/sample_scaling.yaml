@@ -1,0 +1,84 @@
+data: data/sensAIfood_Perten/Wheat_sensAIfood_Perten.csv
+output: outputs/corrected
+split_seed: 2026
+split_strategy: random_group_holdout
+seeds:
+- 11
+- 22
+- 33
+- 44
+- 55
+- 66
+- 77
+- 88
+- 99
+- 110
+subset_sizes:
+- 30
+- 60
+- 90
+- 120
+models:
+- PLSR
+- Ridge
+- SVR
+- CNN
+cv_folds: 3
+preprocessing:
+  protein: snv
+  moisture: 1st
+feature_selection: none
+augmentation:
+  ratios:
+  - 1
+  - 2
+  - 3
+  methods:
+  - mild_noise
+  - moderate_noise
+  - offset
+  - tilt
+  - noise_baseline
+  - mixup
+  - combined
+  - intensity
+  mild_fraction: 0.001
+  moderate_fraction: 0.005
+  baseline_fraction: 0.002
+  intensity_sd: 0.002
+  status: exploratory_scale_relative_sensitivity_not_instrument_calibrated
+cnn:
+  epochs: 80
+  patience: 12
+  batch_size: 32
+  lr: 0.001
+  weight_decay: 0.0001
+  validation_fraction: 0.2
+  architecture: Conv1d(1,16,7),ReLU,MaxPool2,Conv1d(16,32,5),ReLU,AdaptiveAvgPool8,Dense32,Dropout0.2,Dense1
+workers: 4
+model_grids:
+  PLSR:
+    n_components:
+    - 1
+    - 2
+    - 4
+    - 6
+    - 8
+    - 12
+    - 15
+  Ridge:
+    alpha:
+    - 0.0001
+    - 0.01
+    - 1
+    - 100
+  SVR:
+    C:
+    - 1
+    - 100
+    gamma:
+    - scale
+    - 0.001
+    epsilon:
+    - 0.01
+    - 0.1

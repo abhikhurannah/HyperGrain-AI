@@ -1,0 +1,1 @@
+run_id,study,target,model,seed,real_training_samples,real_fitting_samples,validation_samples,synthetic_training_samples,total_training_samples,total_fitting_samples,fixed_test_samples,augmentation,ratio,details,Rp2,RMSEP,MAE,RPD,RPIQ,Bias

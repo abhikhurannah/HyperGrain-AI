@@ -1,0 +1,47 @@
+{
+  "model_grids": {
+    "PLSR": {
+      "n_components": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        12,
+        15
+      ]
+    },
+    "Ridge": {
+      "alpha": [
+        0.0001,
+        0.01,
+        1,
+        100
+      ]
+    },
+    "SVR": {
+      "C": [
+        1,
+        100
+      ],
+      "gamma": [
+        "scale",
+        0.001
+      ],
+      "epsilon": [
+        0.01,
+        0.1
+      ]
+    }
+  },
+  "cnn": {
+    "epochs": 80,
+    "patience": 12,
+    "batch_size": 32,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "validation_fraction": 0.2,
+    "architecture": "Conv1d(1,16,7),ReLU,MaxPool2,Conv1d(16,32,5),ReLU,AdaptiveAvgPool8,Dense32,Dropout0.2,Dense1"
+  },
+  "note": "Grid values and architecture used in the run; equivalent original code defaults were subsequently exposed in YAML"
+}
