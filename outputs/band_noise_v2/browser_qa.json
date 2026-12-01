@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "observed": [
+    "Protein at 0.5% noise shows all four nominal N values and three policies",
+    "Moisture/1% selector updates pipeline and all table values",
+    "Global wheat selector hidden in new panel",
+    "All three scientific figures and report links present"
+  ],
+  "server_stopped_after_review": true
+}

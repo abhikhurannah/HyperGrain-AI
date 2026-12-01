@@ -1,0 +1,12 @@
+{
+  "seconds": 40.35645580291748,
+  "searches": 8,
+  "candidate_count_per_search": 539,
+  "selection_uses_test_labels": false,
+  "measured_dataset_N": 150,
+  "nominal_N_includes_augmented_training_rows": true,
+  "noise_law": "Gaussian noise SD fraction of measured training median spectral range plus independent additive offset and linear tilt SD 0.002 of that range; zero fraction means no corruption",
+  "CV_selection": "Mean squared error equally weighted over two augmentation ratios, five noise fractions and measured validation rows, with clean RMSE guard 1.5x best clean candidate",
+  "baseline": "Previous denoised policy retuned inside each calibration subset, then refit with the same noisy augmentation budget",
+  "nested_N_labels": "150/500 are full-data-equivalent augmentation ratios; actual fit row counts are recorded"
+}

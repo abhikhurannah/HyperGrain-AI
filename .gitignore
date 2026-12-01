@@ -38,3 +38,5 @@ deliverables/
 /data/external_verified/corn_verified.mat
 /outputs/nutrition_v1/robustness_mode/checkpoints/
 /tmp/pdfs/
+# Preliminary band/noise pilot retained locally; final expanded search is v2
+/outputs/band_noise_v1/

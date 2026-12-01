@@ -1,0 +1,23 @@
+output: outputs/band_noise_v2
+seed: 20261201
+workers: 4
+folds: 3
+tasks: [wheat_protein, wheat_moisture]
+preprocessing: [pca8_snv, pca16_raw, pca20_snv, pca20_first, pca12_first, pca20_msc, emsc2, emsc2_smooth, detrend_snv, gaussian_snv, median_sg_snv]
+bands: [all, f20, f50, mi20, vip20, interval28, spaced20]
+models:
+  - {model: PLSR, params: {n_components: 4}}
+  - {model: PLSR, params: {n_components: 8}}
+  - {model: Ridge, params: {alpha: 1.0}}
+  - {model: Ridge, params: {alpha: 10.0}}
+  - {model: Ridge, params: {alpha: 100.0}}
+  - {model: SVR, params: {C: 10.0, epsilon: 0.05, gamma: scale}}
+  - {model: SVR, params: {C: 100.0, epsilon: 0.05, gamma: scale}}
+selection_ratios: [0.0, 2.9166666666666665]
+nominal_total_N: [150, 300, 500, 750]
+augmentation_fractions: [0.001, 0.003, 0.005, 0.01]
+noise_fractions: [0.0, 0.001, 0.003, 0.005, 0.01]
+noise_seeds: [11, 22, 33, 44, 55]
+training_seeds: [11, 22, 33]
+baseline_fraction: 0.002
+clean_RMSE_guard_factor: 1.5

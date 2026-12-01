@@ -1,0 +1,9 @@
+{
+  "pilot_output": "outputs/band_noise_v1",
+  "pilot_candidates": 294,
+  "final_candidates": 539,
+  "reason_for_expansion": "Include higher retained PCA ranks and earlier derivative/MSC branches plus Ridge alpha 10, addressing signal loss in the pilot.",
+  "holdout_previously_exposed": true,
+  "final_model_selection": "Training CV only; no post-holdout choice between pilot and final models",
+  "pilot_results_preserved_locally": true
+}

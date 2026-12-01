@@ -1,0 +1,9 @@
+task,nominal_total_N,measured_train,synthetic_train,fitted_rows,measured_test
+wheat_moisture,150,120,0,120,30
+wheat_moisture,300,120,150,270,30
+wheat_moisture,500,120,350,470,30
+wheat_moisture,750,120,600,720,30
+wheat_protein,150,120,0,120,30
+wheat_protein,300,120,150,270,30
+wheat_protein,500,120,350,470,30
+wheat_protein,750,120,600,720,30

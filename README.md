@@ -65,3 +65,25 @@ Reproduction order in a separate checkout/copy without outputs/nutrition_v1 (ret
 The PDF report is output/pdf/HyperGrain_Nutrition_Extension_Report.pdf. Complete results, model selection, predictions, nested CV, noise stress, source audit and calibration-transfer evidence are in outputs/nutrition_v1. The dashboard adds a Nutrition Models tab. New inference uses scripts/predict_nutrition.py with --task wheat_protein/wheat_moisture/corn_starch/corn_oil/tecator_fat, --input/--output and --mode ensemble/baseline/robust. Supply ordered band_000 ... channels on the correct source scale. Corn secondary devices require --instrument mp5spec/mp6spec and paired calibration maps; transfer remains limited.
 
 Dataset sources: https://eigenvector.com/resources/data-sets/ and https://lib.stat.cmu.edu/datasets/tecator. Preserve Tecator's full permission note. No blanket source-data redistribution license is claimed for corn; the new delivery excludes an additional raw corn file and supplies the download route. Very high-fat extrapolation fails, and clean-data improvements can come with noise sensitivity. These are small benchmark results, not independent deployment validation.
+
+## Band selection under N scaling and added noise (1 December 2026)
+
+The new `configs/band_noise.yaml` and `src/band_noise.py` extend the wheat protein/moisture study with 11 preprocessing branches: training-fitted PCA reconstruction combined with raw/SNV/MSC/first derivatives, quadratic EMSC with optional smoothing, detrending plus SG/SNV, Gaussian/SNV, and median/SG/SNV. Seven wavelength policies compare all 141 bands, F-score top 20/50, mutual-information top 20, PLS VIP top 20, a seven-channel interval filter and spaced F-score top 20. The spacing filter is not SPA, and the interval filter is not interval PLS.
+
+The completed run is `outputs/band_noise_v2/`. It searches 539 candidates inside measured-parent folds, then repeats complete selection in three outer folds. Nominal N=150/300/500/750 means **150 original measured samples plus 0/150/350/600 noisy training copies**. The fixed measured split remains 120 training / 30 test samples. Synthetic copies never cross a parent split. References, PCA, band scores and input scaling fit original measured training rows; the regression stage fits the expanded calibration set. Noise challenges span 0%, 0.1%, 0.3%, 0.5% and 1% training spectral range, with simulated baseline offset/tilt for nonzero noise. These differ from the earlier pure Gaussian nutrition challenge.
+
+At N=500 and 0.5% noise, mean heldout R² changes from 0.7576 to 0.7910 for protein and 0.9379 to 0.9403 for moisture versus the earlier denoised policy fitted with the same augmentation budget (RMSEP reductions 7.2% / 2.1%). These are noise-oriented policies, not replacements for the earlier clean-accuracy ensemble. Larger N is not uniformly better; 1% noise improvements largely disappear. Training CV selects all bands for protein and 20 spaced wavelengths for moisture. The dashboard tab **Band Selection & N**, new PDF and CSV tables retain every condition and the all-band control. The fixed holdout was already exposed, including a preliminary smaller-rank search in this extension; this is exploratory work, not independent external validation.
+
+Commands (training refuses to overwrite a completed output directory; select a fresh `output` in the config to reproduce):
+
+```bash
+.venv/bin/python scripts/run_band_noise.py
+.venv/bin/python scripts/verify_band_noise.py
+MPLCONFIGDIR=/private/tmp/hypergrain-mpl .venv/bin/python scripts/report_band_noise.py
+.venv/bin/python scripts/predict_band_noise.py --task wheat_protein --input spectra.csv --output predictions.csv --n 500
+.venv/bin/python app.py
+```
+
+Inference expects the original wavelength column names `950`, `955`, ..., `1650`; only spectra enter prediction. The audit reconstructs 2,268 metric rows and 75,600 predictions from 108 saved fitted artifacts. Full test suite: 98 passed. Main files: `N_noise_summary.csv`, `before_after.csv`, `nested_CV_summary.csv`, `selected_bands_nm.csv`, `augmentation_provenance.csv`, `training_cv_candidates.csv`, `verification.json` and `output/pdf/HyperGrain_Band_Selection_Noise_Report.pdf`. The delivery archive includes the fitted binaries; Git stores reproducible source/results.
+
+Method references: [scikit-learn feature selection](https://scikit-learn.org/stable/modules/feature_selection.html) and [polynomial EMSC](https://doi.org/10.1002/jrs.4886).

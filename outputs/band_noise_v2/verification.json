@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "metric_rows_recomputed": 2268,
+  "prediction_rows": 75600,
+  "model_artifacts": 108,
+  "all_inner_and_outer_groups_disjoint": true,
+  "source_targets_unchanged": true,
+  "augmentation_training_parents_only": true,
+  "band_scores_and_references_fitted_to_measured_training_rows_only": true,
+  "actual_measured_dataset_N": 150,
+  "test_N": 30
+}
