@@ -30,13 +30,13 @@ data/Hyperspectral data of wheat seeds/
 *.log
 scratch/
 
-# Reproducible fitted binaries are included in the delivery archive, not Git history
-outputs/*/checkpoints/
+# Saved experiment checkpoints are tracked for the requested GitHub handoff.
 deliverables/
 
 # Re-downloadable verified corn source; avoid duplicating raw source data
 /data/external_verified/corn_verified.mat
-/outputs/nutrition_v1/robustness_mode/checkpoints/
 /tmp/pdfs/
-# Preliminary band/noise pilot retained locally; final expanded search is v2
-/outputs/band_noise_v1/
+
+# Private presentation build staging and validation files
+/.presentation-build/
+/.chart-data-*/

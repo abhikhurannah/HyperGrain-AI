@@ -1,0 +1,262 @@
+{
+  "wheat_protein__final": {
+    "after": {
+      "preprocessing": "pca8_snv",
+      "bands": "f50",
+      "model": "Ridge",
+      "params": {
+        "alpha": 1.0
+      },
+      "robust_CV_MSE": 1.4864013749959164,
+      "clean_CV_RMSE": 0.9452407043213983
+    },
+    "all_bands_control": {
+      "preprocessing": "pca8_snv",
+      "bands": "all",
+      "model": "Ridge",
+      "params": {
+        "alpha": 1.0
+      },
+      "robust_CV_MSE": 1.6415067825663892,
+      "clean_CV_RMSE": 0.9138637998379983
+    },
+    "before": {
+      "rank": 20,
+      "preprocessing": "sg_first_21",
+      "model": "Ridge",
+      "params": {
+        "alpha": 10.0
+      },
+      "clean_CV_RMSE": 0.5141729943556582,
+      "robust_CV_MSE": 1.1806378788411571
+    }
+  },
+  "wheat_protein__outer0": {
+    "after": {
+      "preprocessing": "pca8_snv",
+      "bands": "interval28",
+      "model": "PLSR",
+      "params": {
+        "n_components": 8
+      },
+      "robust_CV_MSE": 1.6254126829309672,
+      "clean_CV_RMSE": 0.9219794825056421
+    },
+    "all_bands_control": {
+      "preprocessing": "pca16_raw",
+      "bands": "all",
+      "model": "PLSR",
+      "params": {
+        "n_components": 8
+      },
+      "robust_CV_MSE": 1.7552498678394495,
+      "clean_CV_RMSE": 0.8139849948364924
+    },
+    "before": {
+      "rank": 20,
+      "preprocessing": "raw",
+      "model": "PLSR",
+      "params": {
+        "n_components": 8
+      },
+      "clean_CV_RMSE": 0.6086595575422084,
+      "robust_CV_MSE": 1.1127334611451023
+    }
+  },
+  "wheat_protein__outer1": {
+    "after": {
+      "preprocessing": "emsc2",
+      "bands": "all",
+      "model": "SVR",
+      "params": {
+        "C": 10.0,
+        "epsilon": 0.05,
+        "gamma": "scale"
+      },
+      "robust_CV_MSE": 2.546053482710695,
+      "clean_CV_RMSE": 0.9139074010418222
+    },
+    "all_bands_control": {
+      "preprocessing": "emsc2",
+      "bands": "all",
+      "model": "SVR",
+      "params": {
+        "C": 10.0,
+        "epsilon": 0.05,
+        "gamma": "scale"
+      },
+      "robust_CV_MSE": 2.546053482710695,
+      "clean_CV_RMSE": 0.9139074010418222
+    },
+    "before": {
+      "rank": 20,
+      "preprocessing": "snv",
+      "model": "PLSR",
+      "params": {
+        "n_components": 8
+      },
+      "clean_CV_RMSE": 0.5098180263840459,
+      "robust_CV_MSE": 1.67581990779786
+    }
+  },
+  "wheat_protein__outer2": {
+    "after": {
+      "preprocessing": "pca8_snv",
+      "bands": "f50",
+      "model": "Ridge",
+      "params": {
+        "alpha": 1.0
+      },
+      "robust_CV_MSE": 1.6834882821300636,
+      "clean_CV_RMSE": 0.9720417817017447
+    },
+    "all_bands_control": {
+      "preprocessing": "pca16_raw",
+      "bands": "all",
+      "model": "PLSR",
+      "params": {
+        "n_components": 8
+      },
+      "robust_CV_MSE": 2.1958193070995917,
+      "clean_CV_RMSE": 0.8272277569498465
+    },
+    "before": {
+      "rank": 20,
+      "preprocessing": "sg_first_21",
+      "model": "Ridge",
+      "params": {
+        "alpha": 10.0
+      },
+      "clean_CV_RMSE": 0.6776821919187266,
+      "robust_CV_MSE": 1.3484949468824692
+    }
+  },
+  "wheat_moisture__final": {
+    "after": {
+      "preprocessing": "pca8_snv",
+      "bands": "spaced20",
+      "model": "Ridge",
+      "params": {
+        "alpha": 1.0
+      },
+      "robust_CV_MSE": 0.19841309784189098,
+      "clean_CV_RMSE": 0.4158705145470933
+    },
+    "all_bands_control": {
+      "preprocessing": "pca8_snv",
+      "bands": "all",
+      "model": "Ridge",
+      "params": {
+        "alpha": 1.0
+      },
+      "robust_CV_MSE": 0.21384519467577676,
+      "clean_CV_RMSE": 0.42832103594462173
+    },
+    "before": {
+      "rank": 8,
+      "preprocessing": "snv",
+      "model": "PLSR",
+      "params": {
+        "n_components": 8
+      },
+      "clean_CV_RMSE": 0.4045765052591782,
+      "robust_CV_MSE": 0.18285253831033457
+    }
+  },
+  "wheat_moisture__outer0": {
+    "after": {
+      "preprocessing": "pca8_snv",
+      "bands": "spaced20",
+      "model": "PLSR",
+      "params": {
+        "n_components": 8
+      },
+      "robust_CV_MSE": 0.2903974591349423,
+      "clean_CV_RMSE": 0.45435266274709213
+    },
+    "all_bands_control": {
+      "preprocessing": "pca8_snv",
+      "bands": "all",
+      "model": "PLSR",
+      "params": {
+        "n_components": 8
+      },
+      "robust_CV_MSE": 0.2930722974628479,
+      "clean_CV_RMSE": 0.4577118919477362
+    },
+    "before": {
+      "rank": 12,
+      "preprocessing": "sg_first_21",
+      "model": "Ridge",
+      "params": {
+        "alpha": 10.0
+      },
+      "clean_CV_RMSE": 0.3658731769593615,
+      "robust_CV_MSE": 0.17231956578977314
+    }
+  },
+  "wheat_moisture__outer1": {
+    "after": {
+      "preprocessing": "pca8_snv",
+      "bands": "mi20",
+      "model": "PLSR",
+      "params": {
+        "n_components": 8
+      },
+      "robust_CV_MSE": 0.2518125247425813,
+      "clean_CV_RMSE": 0.4384051087961649
+    },
+    "all_bands_control": {
+      "preprocessing": "pca8_snv",
+      "bands": "all",
+      "model": "PLSR",
+      "params": {
+        "n_components": 4
+      },
+      "robust_CV_MSE": 0.2687564296364883,
+      "clean_CV_RMSE": 0.4641042455727374
+    },
+    "before": {
+      "rank": 20,
+      "preprocessing": "snv",
+      "model": "Ridge",
+      "params": {
+        "alpha": 10.0
+      },
+      "clean_CV_RMSE": 0.3588309524627314,
+      "robust_CV_MSE": 0.1467843625556009
+    }
+  },
+  "wheat_moisture__outer2": {
+    "after": {
+      "preprocessing": "gaussian_snv",
+      "bands": "all",
+      "model": "Ridge",
+      "params": {
+        "alpha": 1.0
+      },
+      "robust_CV_MSE": 0.36363657410041195,
+      "clean_CV_RMSE": 0.381083589816615
+    },
+    "all_bands_control": {
+      "preprocessing": "gaussian_snv",
+      "bands": "all",
+      "model": "Ridge",
+      "params": {
+        "alpha": 1.0
+      },
+      "robust_CV_MSE": 0.36363657410041195,
+      "clean_CV_RMSE": 0.381083589816615
+    },
+    "before": {
+      "rank": 8,
+      "preprocessing": "snv",
+      "model": "PLSR",
+      "params": {
+        "n_components": 8
+      },
+      "clean_CV_RMSE": 0.38419560977102274,
+      "robust_CV_MSE": 0.1693314235051314
+    }
+  }
+}

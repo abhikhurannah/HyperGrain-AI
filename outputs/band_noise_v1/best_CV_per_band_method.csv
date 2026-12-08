@@ -1,0 +1,15 @@
+run_id,preprocessing,bands,model,params,robust_CV_MSE,clean_CV_RMSE,robust_CV_RMSE
+wheat_moisture__final,pca8_snv,all,Ridge,"{""alpha"": 1.0}",0.2138451946757767,0.4283210359446217,0.4624339895334
+wheat_moisture__final,pca8_snv,f20,PLSR,"{""n_components"": 8}",0.211969529965706,0.4304760426108416,0.4604014877970161
+wheat_moisture__final,pca8_snv,f50,Ridge,"{""alpha"": 1.0}",0.2166572765213616,0.4312205164050439,0.465464581382259
+wheat_moisture__final,pca8_snv,interval28,PLSR,"{""n_components"": 8}",0.2208247112709152,0.4346078223809881,0.4699198987816064
+wheat_moisture__final,pca8_snv,mi20,PLSR,"{""n_components"": 8}",0.276956163043054,0.4910116668734939,0.5262662472960374
+wheat_moisture__final,pca8_snv,spaced20,Ridge,"{""alpha"": 1.0}",0.1984130978418909,0.4158705145470933,0.4454358515453049
+wheat_moisture__final,pca8_snv,vip20,PLSR,"{""n_components"": 8}",0.2131733488303197,0.4299713708741544,0.46170699456508096
+wheat_protein__final,pca8_snv,all,Ridge,"{""alpha"": 1.0}",1.6415067825663892,0.9138637998379984,1.2812130121749423
+wheat_protein__final,pca8_snv,f20,PLSR,"{""n_components"": 8}",1.6437974923243477,0.9103527166347326,1.2821066618360375
+wheat_protein__final,pca8_snv,f50,Ridge,"{""alpha"": 1.0}",1.4864013749959164,0.9452407043213984,1.2191806162320316
+wheat_protein__final,pca8_snv,interval28,PLSR,"{""n_components"": 8}",1.661411493690886,0.92166238017448,1.288957522066141
+wheat_protein__final,pca8_snv,mi20,PLSR,"{""n_components"": 8}",1.7931174331438255,0.9269697564722608,1.3390733486795356
+wheat_protein__final,pca8_snv,spaced20,Ridge,"{""alpha"": 1.0}",1.5388650383637632,0.9907409219266,1.2405099912389916
+wheat_protein__final,pca8_snv,vip20,Ridge,"{""alpha"": 1.0}",1.6250827892868718,1.1611065533769205,1.2747873506145533

@@ -84,6 +84,13 @@ MPLCONFIGDIR=/private/tmp/hypergrain-mpl .venv/bin/python scripts/report_band_no
 .venv/bin/python app.py
 ```
 
-Inference expects the original wavelength column names `950`, `955`, ..., `1650`; only spectra enter prediction. The audit reconstructs 2,268 metric rows and 75,600 predictions from 108 saved fitted artifacts. Full test suite: 98 passed. Main files: `N_noise_summary.csv`, `before_after.csv`, `nested_CV_summary.csv`, `selected_bands_nm.csv`, `augmentation_provenance.csv`, `training_cv_candidates.csv`, `verification.json` and `output/pdf/HyperGrain_Band_Selection_Noise_Report.pdf`. The delivery archive includes the fitted binaries; Git stores reproducible source/results.
+Inference expects the original wavelength column names `950`, `955`, ..., `1650`; only spectra enter prediction. The audit reconstructs 2,268 metric rows and 75,600 predictions from 108 saved fitted artifacts. Full test suite: 98 passed. Main files: `N_noise_summary.csv`, `before_after.csv`, `nested_CV_summary.csv`, `selected_bands_nm.csv`, `augmentation_provenance.csv`, `training_cv_candidates.csv`, `verification.json` and `output/pdf/HyperGrain_Band_Selection_Noise_Report.pdf`. The GitHub handoff includes fitted checkpoint binaries, source/results and a SHA-256 inventory in `models_manifest.json`.
 
 Method references: [scikit-learn feature selection](https://scikit-learn.org/stable/modules/feature_selection.html) and [polynomial EMSC](https://doi.org/10.1002/jrs.4886).
+
+
+## Detailed implementation and complete handoff
+
+Read [improvement.md](improvement.md) for the preprocessing equations, seven band policies, augmentation/noise law, nested-validation protocol, before/after results and limitations. The complete handoff includes the available checkpoints under `outputs/**/checkpoints/` and both the original and revised 21-slide deck under `presentations/`.
+
+Run `.venv/bin/python scripts/verify_model_manifest.py` after cloning to verify all checkpoint bytes without loading model objects. The inventory contains 3,382 joblib artifacts and 660 checkpoint membership CSVs (4,042 files total, approximately 400 MB). These include final, nested, learning and exploratory pilot runs. Use `outputs/band_noise_v2/` for the current wheat band-selection study.

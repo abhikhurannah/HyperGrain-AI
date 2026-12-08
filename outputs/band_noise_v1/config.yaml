@@ -1,0 +1,77 @@
+augmentation_fractions:
+- 0.001
+- 0.003
+- 0.005
+- 0.01
+bands:
+- all
+- f20
+- f50
+- mi20
+- vip20
+- interval28
+- spaced20
+baseline_fraction: 0.002
+clean_RMSE_guard_factor: 1.5
+folds: 3
+models:
+- model: PLSR
+  params:
+    n_components: 4
+- model: PLSR
+  params:
+    n_components: 8
+- model: Ridge
+  params:
+    alpha: 1.0
+- model: Ridge
+  params:
+    alpha: 100.0
+- model: SVR
+  params:
+    C: 10.0
+    epsilon: 0.05
+    gamma: scale
+- model: SVR
+  params:
+    C: 100.0
+    epsilon: 0.05
+    gamma: scale
+noise_fractions:
+- 0.0
+- 0.001
+- 0.003
+- 0.005
+- 0.01
+noise_seeds:
+- 11
+- 22
+- 33
+- 44
+- 55
+nominal_total_N:
+- 150
+- 300
+- 500
+- 750
+output: outputs/band_noise_v1
+preprocessing:
+- pca8_snv
+- pca16_raw
+- emsc2
+- emsc2_smooth
+- detrend_snv
+- gaussian_snv
+- median_sg_snv
+seed: 20261201
+selection_ratios:
+- 0.0
+- 2.9166666666666665
+tasks:
+- wheat_protein
+- wheat_moisture
+training_seeds:
+- 11
+- 22
+- 33
+workers: 4
